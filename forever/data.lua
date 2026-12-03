@@ -27079,24 +27079,10 @@ nodes[1454] = {
 		description = L["Mount Quartermaster"],
 		faction = "Horde",
 	},
-	[52006900] = {
-		name = L["Alowicious Czervik"],
-		npcID = 14480,
-		category = "vendors",
-		description = L["Sweet Treats"],
-		faction = "Horde",
-	},
 	[31007360] = {
 		name = L["Orgrimmar Commendation Officer"],
 		npcID = 15736,
 		category = "vendors",
-		faction = "Horde",
-	},
-	[53206660] = {
-		name = L["Kaymard Copperpinch"],
-		npcID = 216924,
-		category = "vendors",
-		description = L["Smokywood Pastures"],
 		faction = "Horde",
 	},
 	[34803800] = {
