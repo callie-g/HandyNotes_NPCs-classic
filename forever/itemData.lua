@@ -18357,14 +18357,6 @@ t[276063] = {
 	sellPrice = 0,
 	reqLevel = 40,
 }
-t[20387] = {
-	name = L["Forsaken Stink Bomb Cluster"],
-	quality = 1,
-	icon = "inv_potion_12",
-	buyPrice = 1000,
-	sellPrice = 0,
-	reqLevel = 0,
-}
 t[1939] = {
 	name = L["Skin of Sweet Rum"],
 	quality = 1,
@@ -25254,70 +25246,6 @@ t[18635] = {
 	sellPrice = 100,
 	reqLevel = 35,
 }
-t[205950] = {
-	name = L["Tenebrous Epiphany"],
-	quality = 2,
-	icon = "spell_fire_elementaldevastation",
-	buyPrice = 20000,
-	sellPrice = 0,
-	reqLevel = 1,
-}
-t[211385] = {
-	name = L["Rune of Serpent Spread"],
-	quality = 2,
-	icon = "inv_misc_rune_06",
-	buyPrice = 20000,
-	sellPrice = 0,
-	reqLevel = 1,
-}
-t[211386] = {
-	name = L["Spell Notes: Arcane Surge"],
-	quality = 2,
-	icon = "inv_scroll_03",
-	buyPrice = 20000,
-	sellPrice = 0,
-	reqLevel = 1,
-}
-t[211387] = {
-	name = L["Rune of Beckoning Light"],
-	quality = 2,
-	icon = "inv_misc_rune_06",
-	buyPrice = 20000,
-	sellPrice = 0,
-	reqLevel = 1,
-}
-t[211390] = {
-	name = L["Rune of Teasing"],
-	quality = 2,
-	icon = "inv_misc_rune_06",
-	buyPrice = 20000,
-	sellPrice = 0,
-	reqLevel = 1,
-}
-t[211391] = {
-	name = L["Rune of Healing Rain"],
-	quality = 2,
-	icon = "inv_misc_rune_06",
-	buyPrice = 20000,
-	sellPrice = 0,
-	reqLevel = 1,
-}
-t[211392] = {
-	name = L["Rune of Everlasting Affliction"],
-	quality = 2,
-	icon = "inv_misc_rune_06",
-	buyPrice = 20000,
-	sellPrice = 0,
-	reqLevel = 1,
-}
-t[211393] = {
-	name = L["Rune of Single-Minded Fury"],
-	quality = 2,
-	icon = "inv_misc_rune_06",
-	buyPrice = 20000,
-	sellPrice = 0,
-	reqLevel = 1,
-}
 t[13478] = {
 	name = L["Recipe: Elixir of Superior Defense"],
 	quality = 1,
@@ -27585,6 +27513,4910 @@ t[280699] = {
 	sellPrice = 1250,
 	reqLevel = 0,
 }
+t[252026] = {
+	name = L["Gustberry Pie"],
+	quality = 1,
+	icon = "inv_misc_food_10",
+	buyPrice = 125,
+	sellPrice = 6,
+	reqLevel = 5,
+}
+t[252027] = {
+	name = L["Gustberry Juice"],
+	quality = 1,
+	icon = "trade_archaeology_crackedcrystalvial",
+	buyPrice = 125,
+	sellPrice = 6,
+	reqLevel = 5,
+}
+t[252029] = {
+	name = L["Hippogryph Flank"],
+	quality = 1,
+	icon = "inv_misc_food_122_steak",
+	buyPrice = 125,
+	sellPrice = 30,
+	reqLevel = 5,
+}
+t[252030] = {
+	name = L["Pungent Skycheddar"],
+	quality = 1,
+	icon = "inv_misc_food_100_hardcheese",
+	buyPrice = 125,
+	sellPrice = 6,
+	reqLevel = 5,
+}
+t[252032] = {
+	name = L["Red Delicious Stormapple"],
+	quality = 1,
+	icon = "inv_misc_food_19",
+	buyPrice = 125,
+	sellPrice = 30,
+	reqLevel = 5,
+}
+t[276928] = {
+	name = L["Plans: Cloudy Skyforged Chainmail"],
+	quality = 2,
+	icon = "inv_scroll_06",
+	buyPrice = 1250,
+	sellPrice = 312,
+	reqLevel = 0,
+	profession = L["Blacksmithing"],
+	teaches = L["Cloudy Skyforged Chainmail"],
+	learnedAt = 60,
+}
+t[276929] = {
+	name = L["Plans: Cloudy Skyforged Wristguards"],
+	quality = 2,
+	icon = "inv_scroll_06",
+	buyPrice = 950,
+	sellPrice = 237,
+	reqLevel = 0,
+	profession = L["Blacksmithing"],
+	teaches = L["Cloudy Skyforged Wristguards"],
+	learnedAt = 50,
+}
+t[276930] = {
+	name = L["Plans: Cloudy Skyforged Gauntlets"],
+	quality = 2,
+	icon = "inv_scroll_06",
+	buyPrice = 1100,
+	sellPrice = 275,
+	reqLevel = 0,
+	profession = L["Blacksmithing"],
+	teaches = L["Cloudy Skyforged Gauntlets"],
+	learnedAt = 55,
+}
+t[276931] = {
+	name = L["Plans: Cloudy Skyforged Chain"],
+	quality = 2,
+	icon = "inv_scroll_06",
+	buyPrice = 950,
+	sellPrice = 237,
+	reqLevel = 0,
+	profession = L["Blacksmithing"],
+	teaches = L["Cloudy Skyforged Chain"],
+	learnedAt = 50,
+}
+t[276932] = {
+	name = L["Plans: Cloudy Skyforged Legguards"],
+	quality = 2,
+	icon = "inv_scroll_06",
+	buyPrice = 1250,
+	sellPrice = 312,
+	reqLevel = 0,
+	profession = L["Blacksmithing"],
+	teaches = L["Cloudy Skyforged Legguards"],
+	learnedAt = 60,
+}
+t[276933] = {
+	name = L["Plans: Cloudy Skyforged Greaves"],
+	quality = 2,
+	icon = "inv_scroll_06",
+	buyPrice = 1100,
+	sellPrice = 275,
+	reqLevel = 0,
+	profession = L["Blacksmithing"],
+	teaches = L["Cloudy Skyforged Greaves"],
+	learnedAt = 55,
+}
+t[276934] = {
+	name = L["Pattern: Cloudy Gustwoven Harness"],
+	quality = 2,
+	icon = "inv_scroll_06",
+	buyPrice = 1250,
+	sellPrice = 312,
+	reqLevel = 0,
+	profession = L["Leatherworking"],
+	teaches = L["Cloudy Gustwoven Harness"],
+	learnedAt = 60,
+}
+t[276935] = {
+	name = L["Pattern: Cloudy Gustwoven Bracers"],
+	quality = 2,
+	icon = "inv_scroll_06",
+	buyPrice = 950,
+	sellPrice = 237,
+	reqLevel = 0,
+	profession = L["Leatherworking"],
+	teaches = L["Cloudy Gustwoven Bracers"],
+	learnedAt = 50,
+}
+t[276936] = {
+	name = L["Pattern: Cloudy Gustwoven Gloves"],
+	quality = 2,
+	icon = "inv_scroll_06",
+	buyPrice = 1100,
+	sellPrice = 275,
+	reqLevel = 0,
+	profession = L["Leatherworking"],
+	teaches = L["Cloudy Gustwoven Gloves"],
+	learnedAt = 55,
+}
+t[276937] = {
+	name = L["Pattern: Cloudy Gustwoven Belt"],
+	quality = 2,
+	icon = "inv_scroll_06",
+	buyPrice = 950,
+	sellPrice = 237,
+	reqLevel = 0,
+	profession = L["Leatherworking"],
+	teaches = L["Cloudy Gustwoven Belt"],
+	learnedAt = 50,
+}
+t[276938] = {
+	name = L["Pattern: Cloudy Gustwoven Trousers"],
+	quality = 2,
+	icon = "inv_scroll_06",
+	buyPrice = 1250,
+	sellPrice = 312,
+	reqLevel = 0,
+	profession = L["Leatherworking"],
+	teaches = L["Cloudy Gustwoven Trousers"],
+	learnedAt = 60,
+}
+t[276939] = {
+	name = L["Pattern: Cloudy Gustwoven Boots"],
+	quality = 2,
+	icon = "inv_scroll_06",
+	buyPrice = 1100,
+	sellPrice = 275,
+	reqLevel = 0,
+	profession = L["Leatherworking"],
+	teaches = L["Cloudy Gustwoven Boots"],
+	learnedAt = 55,
+}
+t[276940] = {
+	name = L["Pattern: Cloudy Windraveled Jerkin"],
+	quality = 2,
+	icon = "inv_scroll_06",
+	buyPrice = 1250,
+	sellPrice = 312,
+	reqLevel = 0,
+	profession = L["Leatherworking"],
+	teaches = L["Cloudy Windraveled Jerkin"],
+	learnedAt = 60,
+}
+t[276941] = {
+	name = L["Pattern: Cloudy Windraveled Armguards"],
+	quality = 2,
+	icon = "inv_scroll_06",
+	buyPrice = 950,
+	sellPrice = 237,
+	reqLevel = 0,
+	profession = L["Leatherworking"],
+	teaches = L["Cloudy Windraveled Armguards"],
+	learnedAt = 50,
+}
+t[276942] = {
+	name = L["Pattern: Cloudy Windraveled Mitts"],
+	quality = 2,
+	icon = "inv_scroll_06",
+	buyPrice = 1100,
+	sellPrice = 275,
+	reqLevel = 0,
+	profession = L["Leatherworking"],
+	teaches = L["Cloudy Windraveled Mitts"],
+	learnedAt = 55,
+}
+t[276943] = {
+	name = L["Pattern: Cloudy Windraveled Strap"],
+	quality = 2,
+	icon = "inv_scroll_06",
+	buyPrice = 950,
+	sellPrice = 237,
+	reqLevel = 0,
+	profession = L["Leatherworking"],
+	teaches = L["Cloudy Windraveled Strap"],
+	learnedAt = 50,
+}
+t[276944] = {
+	name = L["Pattern: Cloudy Windraveled Pants"],
+	quality = 2,
+	icon = "inv_scroll_06",
+	buyPrice = 1250,
+	sellPrice = 312,
+	reqLevel = 0,
+	profession = L["Leatherworking"],
+	teaches = L["Cloudy Windraveled Pants"],
+	learnedAt = 60,
+}
+t[276945] = {
+	name = L["Pattern: Cloudy Windraveled Footwraps"],
+	quality = 2,
+	icon = "inv_scroll_06",
+	buyPrice = 1100,
+	sellPrice = 275,
+	reqLevel = 0,
+	profession = L["Leatherworking"],
+	teaches = L["Cloudy Windraveled Footwraps"],
+	learnedAt = 55,
+}
+t[276946] = {
+	name = L["Pattern: Cloudy Stormsewn Vest"],
+	quality = 2,
+	icon = "inv_scroll_06",
+	buyPrice = 1250,
+	sellPrice = 312,
+	reqLevel = 0,
+	profession = L["Tailoring"],
+	teaches = L["Cloudy Stormsewn Vest"],
+	learnedAt = 60,
+}
+t[276947] = {
+	name = L["Pattern: Cloudy Stormsewn Cuffs"],
+	quality = 2,
+	icon = "inv_scroll_06",
+	buyPrice = 950,
+	sellPrice = 237,
+	reqLevel = 0,
+	profession = L["Tailoring"],
+	teaches = L["Cloudy Stormsewn Cuffs"],
+	learnedAt = 50,
+}
+t[276948] = {
+	name = L["Pattern: Cloudy Stormsewn Handwraps"],
+	quality = 2,
+	icon = "inv_scroll_06",
+	buyPrice = 1100,
+	sellPrice = 275,
+	reqLevel = 0,
+	profession = L["Tailoring"],
+	teaches = L["Cloudy Stormsewn Handwraps"],
+	learnedAt = 55,
+}
+t[276949] = {
+	name = L["Pattern: Cloudy Stormsewn Cord"],
+	quality = 2,
+	icon = "inv_scroll_06",
+	buyPrice = 950,
+	sellPrice = 237,
+	reqLevel = 0,
+	profession = L["Tailoring"],
+	teaches = L["Cloudy Stormsewn Cord"],
+	learnedAt = 50,
+}
+t[276950] = {
+	name = L["Pattern: Cloudy Stormsewn Leggings"],
+	quality = 2,
+	icon = "inv_scroll_06",
+	buyPrice = 1250,
+	sellPrice = 312,
+	reqLevel = 0,
+	profession = L["Tailoring"],
+	teaches = L["Cloudy Stormsewn Leggings"],
+	learnedAt = 60,
+}
+t[276951] = {
+	name = L["Pattern: Cloudy Stormsewn Shoes"],
+	quality = 2,
+	icon = "inv_scroll_06",
+	buyPrice = 1100,
+	sellPrice = 275,
+	reqLevel = 0,
+	profession = L["Tailoring"],
+	teaches = L["Cloudy Stormsewn Shoes"],
+	learnedAt = 55,
+}
+t[276952] = {
+	name = L["Plans: Azure Skyforged Chainmail"],
+	quality = 2,
+	icon = "inv_scroll_06",
+	buyPrice = 1250,
+	sellPrice = 312,
+	reqLevel = 0,
+	profession = L["Blacksmithing"],
+	teaches = L["Azure Skyforged Chainmail"],
+	learnedAt = 60,
+}
+t[276953] = {
+	name = L["Plans: Azure Skyforged Wristguards"],
+	quality = 2,
+	icon = "inv_scroll_06",
+	buyPrice = 950,
+	sellPrice = 237,
+	reqLevel = 0,
+	profession = L["Blacksmithing"],
+	teaches = L["Azure Skyforged Wristguards"],
+	learnedAt = 50,
+}
+t[276954] = {
+	name = L["Plans: Azure Skyforged Gauntlets"],
+	quality = 2,
+	icon = "inv_scroll_06",
+	buyPrice = 1100,
+	sellPrice = 275,
+	reqLevel = 0,
+	profession = L["Blacksmithing"],
+	teaches = L["Azure Skyforged Gauntlets"],
+	learnedAt = 55,
+}
+t[276955] = {
+	name = L["Plans: Azure Skyforged Chain"],
+	quality = 2,
+	icon = "inv_scroll_06",
+	buyPrice = 950,
+	sellPrice = 237,
+	reqLevel = 0,
+	profession = L["Blacksmithing"],
+	teaches = L["Azure Skyforged Chain"],
+	learnedAt = 50,
+}
+t[276956] = {
+	name = L["Plans: Azure Skyforged Legguards"],
+	quality = 2,
+	icon = "inv_scroll_06",
+	buyPrice = 1250,
+	sellPrice = 312,
+	reqLevel = 0,
+	profession = L["Blacksmithing"],
+	teaches = L["Azure Skyforged Legguards"],
+	learnedAt = 60,
+}
+t[276957] = {
+	name = L["Plans: Azure Skyforged Greaves"],
+	quality = 2,
+	icon = "inv_scroll_06",
+	buyPrice = 1100,
+	sellPrice = 275,
+	reqLevel = 0,
+	profession = L["Blacksmithing"],
+	teaches = L["Azure Skyforged Greaves"],
+	learnedAt = 55,
+}
+t[276958] = {
+	name = L["Pattern: Azure Gustwoven Harness"],
+	quality = 2,
+	icon = "inv_scroll_06",
+	buyPrice = 1250,
+	sellPrice = 312,
+	reqLevel = 0,
+	profession = L["Leatherworking"],
+	teaches = L["Azure Gustwoven Harness"],
+	learnedAt = 60,
+}
+t[276959] = {
+	name = L["Pattern: Azure Gustwoven Bracers"],
+	quality = 2,
+	icon = "inv_scroll_06",
+	buyPrice = 950,
+	sellPrice = 237,
+	reqLevel = 0,
+	profession = L["Leatherworking"],
+	teaches = L["Azure Gustwoven Bracers"],
+	learnedAt = 50,
+}
+t[276960] = {
+	name = L["Pattern: Azure Gustwoven Gloves"],
+	quality = 2,
+	icon = "inv_scroll_06",
+	buyPrice = 1100,
+	sellPrice = 275,
+	reqLevel = 0,
+	profession = L["Leatherworking"],
+	teaches = L["Azure Gustwoven Gloves"],
+	learnedAt = 55,
+}
+t[276961] = {
+	name = L["Pattern: Azure Gustwoven Belt"],
+	quality = 2,
+	icon = "inv_scroll_06",
+	buyPrice = 950,
+	sellPrice = 237,
+	reqLevel = 0,
+	profession = L["Leatherworking"],
+	teaches = L["Azure Gustwoven Belt"],
+	learnedAt = 50,
+}
+t[276962] = {
+	name = L["Pattern: Azure Gustwoven Trousers"],
+	quality = 2,
+	icon = "inv_scroll_06",
+	buyPrice = 1250,
+	sellPrice = 312,
+	reqLevel = 0,
+	profession = L["Leatherworking"],
+	teaches = L["Azure Gustwoven Trousers"],
+	learnedAt = 60,
+}
+t[276963] = {
+	name = L["Pattern: Azure Gustwoven Boots"],
+	quality = 2,
+	icon = "inv_scroll_06",
+	buyPrice = 1100,
+	sellPrice = 275,
+	reqLevel = 0,
+	profession = L["Leatherworking"],
+	teaches = L["Azure Gustwoven Boots"],
+	learnedAt = 55,
+}
+t[276964] = {
+	name = L["Pattern: Azure Windraveled Jerkin"],
+	quality = 2,
+	icon = "inv_scroll_06",
+	buyPrice = 1250,
+	sellPrice = 312,
+	reqLevel = 0,
+	profession = L["Leatherworking"],
+	teaches = L["Azure Windraveled Jerkin"],
+	learnedAt = 60,
+}
+t[276965] = {
+	name = L["Pattern: Azure Windraveled Armguards"],
+	quality = 2,
+	icon = "inv_scroll_06",
+	buyPrice = 950,
+	sellPrice = 237,
+	reqLevel = 0,
+	profession = L["Leatherworking"],
+	teaches = L["Azure Windraveled Armguards"],
+	learnedAt = 50,
+}
+t[276966] = {
+	name = L["Pattern: Azure Windraveled Mitts"],
+	quality = 2,
+	icon = "inv_scroll_06",
+	buyPrice = 1100,
+	sellPrice = 275,
+	reqLevel = 0,
+	profession = L["Leatherworking"],
+	teaches = L["Azure Windraveled Mitts"],
+	learnedAt = 55,
+}
+t[276967] = {
+	name = L["Pattern: Azure Windraveled Strap"],
+	quality = 2,
+	icon = "inv_scroll_06",
+	buyPrice = 950,
+	sellPrice = 237,
+	reqLevel = 0,
+	profession = L["Leatherworking"],
+	teaches = L["Azure Windraveled Strap"],
+	learnedAt = 50,
+}
+t[276968] = {
+	name = L["Pattern: Azure Windraveled Pants"],
+	quality = 2,
+	icon = "inv_scroll_06",
+	buyPrice = 1250,
+	sellPrice = 312,
+	reqLevel = 0,
+	profession = L["Leatherworking"],
+	teaches = L["Azure Windraveled Pants"],
+	learnedAt = 60,
+}
+t[276969] = {
+	name = L["Pattern: Azure Windraveled Footwraps"],
+	quality = 2,
+	icon = "inv_scroll_06",
+	buyPrice = 1100,
+	sellPrice = 275,
+	reqLevel = 0,
+	profession = L["Leatherworking"],
+	teaches = L["Azure Windraveled Footwraps"],
+	learnedAt = 55,
+}
+t[276970] = {
+	name = L["Pattern: Azure Stormsewn Vest"],
+	quality = 2,
+	icon = "inv_scroll_06",
+	buyPrice = 1250,
+	sellPrice = 312,
+	reqLevel = 0,
+	profession = L["Tailoring"],
+	teaches = L["Azure Stormsewn Vest"],
+	learnedAt = 60,
+}
+t[276971] = {
+	name = L["Pattern: Azure Stormsewn Cuffs"],
+	quality = 2,
+	icon = "inv_scroll_06",
+	buyPrice = 950,
+	sellPrice = 237,
+	reqLevel = 0,
+	profession = L["Tailoring"],
+	teaches = L["Azure Stormsewn Cuffs"],
+	learnedAt = 50,
+}
+t[276972] = {
+	name = L["Pattern: Azure Stormsewn Handwraps"],
+	quality = 2,
+	icon = "inv_scroll_06",
+	buyPrice = 1100,
+	sellPrice = 275,
+	reqLevel = 0,
+	profession = L["Tailoring"],
+	teaches = L["Azure Stormsewn Handwraps"],
+	learnedAt = 55,
+}
+t[276973] = {
+	name = L["Pattern: Azure Stormsewn Cord"],
+	quality = 2,
+	icon = "inv_scroll_06",
+	buyPrice = 950,
+	sellPrice = 237,
+	reqLevel = 0,
+	profession = L["Tailoring"],
+	teaches = L["Azure Stormsewn Cord"],
+	learnedAt = 50,
+}
+t[276974] = {
+	name = L["Pattern: Azure Stormsewn Leggings"],
+	quality = 2,
+	icon = "inv_scroll_06",
+	buyPrice = 1250,
+	sellPrice = 312,
+	reqLevel = 0,
+	profession = L["Tailoring"],
+	teaches = L["Azure Stormsewn Leggings"],
+	learnedAt = 60,
+}
+t[276975] = {
+	name = L["Pattern: Azure Stormsewn Shoes"],
+	quality = 2,
+	icon = "inv_scroll_06",
+	buyPrice = 1100,
+	sellPrice = 275,
+	reqLevel = 0,
+	profession = L["Tailoring"],
+	teaches = L["Azure Stormsewn Shoes"],
+	learnedAt = 55,
+}
+t[280347] = {
+	name = L["Shadowgale Squirrel"],
+	quality = 1,
+	icon = "inv_squirrelflying_albino",
+	buyPrice = 5000,
+	sellPrice = 1250,
+	reqLevel = 0,
+}
+t[280363] = {
+	name = L["Nightclaw Mantle"],
+	quality = 2,
+	icon = "inv_shoulder_06",
+	buyPrice = 816,
+	sellPrice = 163,
+	reqLevel = 15,
+}
+t[269671] = {
+	name = L["Swift Empyrean Galestrider"],
+	quality = 4,
+	icon = "inv_craneskyborneswiftmount_c60_white",
+	buyPrice = 2000000,
+	sellPrice = 0,
+	reqLevel = 60,
+}
+t[269678] = {
+	name = L["Swift Stormy Galestrider"],
+	quality = 4,
+	icon = "inv_craneskyborneswiftmount_c60_blue",
+	buyPrice = 2000000,
+	sellPrice = 0,
+	reqLevel = 60,
+}
+t[269681] = {
+	name = L["Empyrean Galestrider"],
+	quality = 3,
+	icon = "inv_craneskybornemount_c60_white",
+	buyPrice = 200000,
+	sellPrice = 0,
+	reqLevel = 40,
+}
+t[269683] = {
+	name = L["Stormy Galestrider"],
+	quality = 3,
+	icon = "inv_craneskybornemount_c60_blue",
+	buyPrice = 200000,
+	sellPrice = 0,
+	reqLevel = 40,
+}
+t[274930] = {
+	name = L["Umber Galestrider"],
+	quality = 3,
+	icon = "inv_craneskyborne_c60_green",
+	buyPrice = 200000,
+	sellPrice = 0,
+	reqLevel = 40,
+}
+t[274933] = {
+	name = L["Swift Umber Galestrider"],
+	quality = 4,
+	icon = "inv_craneskyborneswiftmount_c60_blue",
+	buyPrice = 2000000,
+	sellPrice = 0,
+	reqLevel = 60,
+}
+t[277104] = {
+	name = L["Zephrali Greatsword"],
+	quality = 1,
+	icon = "inv_sword_2h_skybornec60_b_01_white",
+	buyPrice = 2135,
+	sellPrice = 427,
+	reqLevel = 9,
+}
+t[277105] = {
+	name = L["Zephrali Blade"],
+	quality = 1,
+	icon = "inv_sword_1h_skybornec60_b_01",
+	buyPrice = 1714,
+	sellPrice = 342,
+	reqLevel = 9,
+}
+t[277106] = {
+	name = L["Zephrali Smasher"],
+	quality = 1,
+	icon = "inv_mace_2h_skybornec60_b_01",
+	buyPrice = 2151,
+	sellPrice = 430,
+	reqLevel = 9,
+}
+t[277107] = {
+	name = L["Zephrali Bludgeon"],
+	quality = 1,
+	icon = "inv_mace_1h_skybornec60_b_01",
+	buyPrice = 1727,
+	sellPrice = 345,
+	reqLevel = 9,
+}
+t[277108] = {
+	name = L["Zephrali Knife"],
+	quality = 1,
+	icon = "inv_knife_1h_skybornec60_b_01",
+	buyPrice = 1734,
+	sellPrice = 346,
+	reqLevel = 9,
+}
+t[277109] = {
+	name = L["Zephrali Greatstaff"],
+	quality = 1,
+	icon = "inv_staff_2h_skybornec60_b_01",
+	buyPrice = 2176,
+	sellPrice = 435,
+	reqLevel = 9,
+}
+t[277110] = {
+	name = L["Zephrali Bow"],
+	quality = 1,
+	icon = "inv_bow_1h_skybornec60_b_01",
+	buyPrice = 1345,
+	sellPrice = 269,
+	reqLevel = 9,
+}
+t[277111] = {
+	name = L["Zephrali Crossbow"],
+	quality = 1,
+	icon = "inv_bow_2h_skybornec60_b_01",
+	buyPrice = 1350,
+	sellPrice = 270,
+	reqLevel = 9,
+}
+t[277080] = {
+	name = L["Zephrali Chainmail"],
+	quality = 1,
+	icon = "inv_chest_mail_skybornec60_b_01",
+	buyPrice = 1009,
+	sellPrice = 201,
+	reqLevel = 9,
+}
+t[277081] = {
+	name = L["Zephrali Wristguards"],
+	quality = 1,
+	icon = "inv_bracer_mail_skybornec60_b_01",
+	buyPrice = 506,
+	sellPrice = 101,
+	reqLevel = 9,
+}
+t[277082] = {
+	name = L["Zephrali Gauntlets"],
+	quality = 1,
+	icon = "inv_glove_mail_skybornec60_b_01",
+	buyPrice = 508,
+	sellPrice = 101,
+	reqLevel = 9,
+}
+t[277083] = {
+	name = L["Zephrali Chain"],
+	quality = 1,
+	icon = "inv_belt_mail_skybornec60_b_01",
+	buyPrice = 510,
+	sellPrice = 102,
+	reqLevel = 9,
+}
+t[277084] = {
+	name = L["Zephrali Legguards"],
+	quality = 1,
+	icon = "inv_pant_mail_skybornec60_b_01",
+	buyPrice = 1024,
+	sellPrice = 204,
+	reqLevel = 9,
+}
+t[277085] = {
+	name = L["Zephrali Greaves"],
+	quality = 1,
+	icon = "inv_boot_mail_skybornec60_b_01",
+	buyPrice = 775,
+	sellPrice = 155,
+	reqLevel = 9,
+}
+t[273812] = {
+	name = L["Airy Magister's Shirt"],
+	quality = 1,
+	icon = "inv_chest_armor_skybornec60_a_02",
+	buyPrice = 650,
+	sellPrice = 162,
+	reqLevel = 0,
+}
+t[273813] = {
+	name = L["Airy Peacekeeper's Shirt"],
+	quality = 1,
+	icon = "inv_chest_armor_skybornec60_a_02",
+	buyPrice = 650,
+	sellPrice = 162,
+	reqLevel = 0,
+}
+t[273814] = {
+	name = L["Airy Skyseer's Shirt"],
+	quality = 1,
+	icon = "inv_chest_armor_skybornec60_a_02",
+	buyPrice = 650,
+	sellPrice = 162,
+	reqLevel = 0,
+}
+t[277098] = {
+	name = L["Zephrali Vest"],
+	quality = 1,
+	icon = "inv_chest-_cloth_skybornec60_b_01",
+	buyPrice = 738,
+	sellPrice = 147,
+	reqLevel = 9,
+}
+t[277099] = {
+	name = L["Zephrali Cuffs"],
+	quality = 1,
+	icon = "inv_bracer_cloth_skybornec60_b_01",
+	buyPrice = 370,
+	sellPrice = 74,
+	reqLevel = 9,
+}
+t[277100] = {
+	name = L["Zephrali Handwraps"],
+	quality = 1,
+	icon = "inv_glove_cloth_skybornec60_b_01",
+	buyPrice = 336,
+	sellPrice = 67,
+	reqLevel = 9,
+}
+t[277101] = {
+	name = L["Zephrali Cord"],
+	quality = 1,
+	icon = "inv_belt_cloth_skybornec60_b_01",
+	buyPrice = 337,
+	sellPrice = 67,
+	reqLevel = 9,
+}
+t[277102] = {
+	name = L["Zephrali Leggings"],
+	quality = 1,
+	icon = "inv_pant_cloth_skybornec60_b_01",
+	buyPrice = 678,
+	sellPrice = 135,
+	reqLevel = 9,
+}
+t[277103] = {
+	name = L["Zephrali Shoes"],
+	quality = 1,
+	icon = "inv_boot_cloth_skybornec60_b_01",
+	buyPrice = 510,
+	sellPrice = 102,
+	reqLevel = 9,
+}
+t[277086] = {
+	name = L["Zephrali Harness"],
+	quality = 1,
+	icon = "inv_chest_leather_skybornec60_b_01",
+	buyPrice = 860,
+	sellPrice = 172,
+	reqLevel = 9,
+}
+t[277087] = {
+	name = L["Zephrali Bracers"],
+	quality = 1,
+	icon = "inv_bracer_leather_skybornec60_b_01",
+	buyPrice = 435,
+	sellPrice = 87,
+	reqLevel = 9,
+}
+t[277088] = {
+	name = L["Zephrali Gloves"],
+	quality = 1,
+	icon = "inv_glove_leather_skybornec60_b_01",
+	buyPrice = 437,
+	sellPrice = 87,
+	reqLevel = 9,
+}
+t[277089] = {
+	name = L["Zephrali Belt"],
+	quality = 1,
+	icon = "inv_belt_leather_skybornec60_b_01",
+	buyPrice = 438,
+	sellPrice = 87,
+	reqLevel = 9,
+}
+t[277090] = {
+	name = L["Zephrali Trousers"],
+	quality = 1,
+	icon = "inv_pant_leather_skybornec60_b_01",
+	buyPrice = 873,
+	sellPrice = 174,
+	reqLevel = 9,
+}
+t[277091] = {
+	name = L["Zephrali Boots"],
+	quality = 1,
+	icon = "inv_boot_leather_skybornec60_b_01",
+	buyPrice = 659,
+	sellPrice = 131,
+	reqLevel = 9,
+}
+t[277092] = {
+	name = L["Zephrali Jerkin"],
+	quality = 1,
+	icon = "inv_chest_leather_skybornec60_b_02",
+	buyPrice = 880,
+	sellPrice = 176,
+	reqLevel = 9,
+}
+t[277093] = {
+	name = L["Zephrali Armguards"],
+	quality = 1,
+	icon = "inv_bracer_leather_skybornec60_b_02",
+	buyPrice = 445,
+	sellPrice = 89,
+	reqLevel = 9,
+}
+t[277094] = {
+	name = L["Zephrali Mitts"],
+	quality = 1,
+	icon = "inv_glove_leather_skybornec60_b_02",
+	buyPrice = 458,
+	sellPrice = 91,
+	reqLevel = 9,
+}
+t[277095] = {
+	name = L["Zephrali Strap"],
+	quality = 1,
+	icon = "inv_belt_leather_skybornec60_b_02",
+	buyPrice = 460,
+	sellPrice = 92,
+	reqLevel = 9,
+}
+t[277096] = {
+	name = L["Zephrali Pants"],
+	quality = 1,
+	icon = "inv_pant_leather_skybornec60_b_02",
+	buyPrice = 916,
+	sellPrice = 183,
+	reqLevel = 9,
+}
+t[277097] = {
+	name = L["Zephrali Footwraps"],
+	quality = 1,
+	icon = "inv_boot_leather_skybornec60_b_02",
+	buyPrice = 691,
+	sellPrice = 138,
+	reqLevel = 9,
+}
+t[16533] = {
+	name = L["Warlord's Silk Cowl"],
+	quality = 4,
+	icon = "inv_helmet_08",
+	buyPrice = 102523,
+	sellPrice = 20504,
+	reqLevel = 60,
+}
+t[16534] = {
+	name = L["General's Silk Trousers"],
+	quality = 4,
+	icon = "inv_pants_07",
+	buyPrice = 118504,
+	sellPrice = 23700,
+	reqLevel = 60,
+}
+t[16535] = {
+	name = L["Warlord's Silk Raiment"],
+	quality = 4,
+	icon = "inv_chest_leather_01",
+	buyPrice = 137669,
+	sellPrice = 27533,
+	reqLevel = 60,
+}
+t[16536] = {
+	name = L["Warlord's Silk Amice"],
+	quality = 4,
+	icon = "inv_shoulder_19",
+	buyPrice = 93758,
+	sellPrice = 18751,
+	reqLevel = 60,
+}
+t[16539] = {
+	name = L["General's Silk Boots"],
+	quality = 4,
+	icon = "inv_boots_05",
+	buyPrice = 84182,
+	sellPrice = 16836,
+	reqLevel = 60,
+}
+t[16540] = {
+	name = L["General's Silk Handguards"],
+	quality = 4,
+	icon = "inv_gauntlets_19",
+	buyPrice = 56325,
+	sellPrice = 11265,
+	reqLevel = 60,
+}
+t[16541] = {
+	name = L["Warlord's Plate Armor"],
+	quality = 4,
+	icon = "inv_chest_plate16",
+	buyPrice = 130894,
+	sellPrice = 26178,
+	reqLevel = 60,
+}
+t[16542] = {
+	name = L["Warlord's Plate Headpiece"],
+	quality = 4,
+	icon = "inv_helmet_09",
+	buyPrice = 98535,
+	sellPrice = 19707,
+	reqLevel = 60,
+}
+t[16543] = {
+	name = L["General's Plate Leggings"],
+	quality = 4,
+	icon = "inv_pants_04",
+	buyPrice = 113910,
+	sellPrice = 22782,
+	reqLevel = 60,
+}
+t[16544] = {
+	name = L["Warlord's Plate Shoulders"],
+	quality = 4,
+	icon = "inv_shoulder_11",
+	buyPrice = 99253,
+	sellPrice = 19850,
+	reqLevel = 60,
+}
+t[16545] = {
+	name = L["General's Plate Boots"],
+	quality = 4,
+	icon = "inv_boots_plate_04",
+	buyPrice = 86054,
+	sellPrice = 17210,
+	reqLevel = 60,
+}
+t[16548] = {
+	name = L["General's Plate Gauntlets"],
+	quality = 4,
+	icon = "inv_gauntlets_10",
+	buyPrice = 57993,
+	sellPrice = 11598,
+	reqLevel = 60,
+}
+t[16549] = {
+	name = L["Warlord's Dragonhide Hauberk"],
+	quality = 4,
+	icon = "inv_chest_chain_16",
+	buyPrice = 168443,
+	sellPrice = 33688,
+	reqLevel = 60,
+}
+t[16550] = {
+	name = L["Warlord's Dragonhide Helmet"],
+	quality = 4,
+	icon = "inv_helmet_09",
+	buyPrice = 126788,
+	sellPrice = 25357,
+	reqLevel = 60,
+}
+t[16551] = {
+	name = L["Warlord's Dragonhide Epaulets"],
+	quality = 4,
+	icon = "inv_shoulder_07",
+	buyPrice = 127243,
+	sellPrice = 25448,
+	reqLevel = 60,
+}
+t[16552] = {
+	name = L["General's Dragonhide Leggings"],
+	quality = 4,
+	icon = "inv_pants_06",
+	buyPrice = 147067,
+	sellPrice = 29413,
+	reqLevel = 60,
+}
+t[16554] = {
+	name = L["General's Dragonhide Boots"],
+	quality = 4,
+	icon = "inv_boots_08",
+	buyPrice = 111087,
+	sellPrice = 22217,
+	reqLevel = 60,
+}
+t[16555] = {
+	name = L["General's Dragonhide Gloves"],
+	quality = 4,
+	icon = "inv_gauntlets_25",
+	buyPrice = 69095,
+	sellPrice = 13819,
+	reqLevel = 60,
+}
+t[16558] = {
+	name = L["General's Leather Treads"],
+	quality = 4,
+	icon = "inv_boots_08",
+	buyPrice = 104823,
+	sellPrice = 20964,
+	reqLevel = 60,
+}
+t[16560] = {
+	name = L["General's Leather Mitts"],
+	quality = 4,
+	icon = "inv_gauntlets_25",
+	buyPrice = 70400,
+	sellPrice = 14080,
+	reqLevel = 60,
+}
+t[16561] = {
+	name = L["Warlord's Leather Helm"],
+	quality = 4,
+	icon = "inv_helmet_09",
+	buyPrice = 122700,
+	sellPrice = 24540,
+	reqLevel = 60,
+}
+t[16562] = {
+	name = L["Warlord's Leather Spaulders"],
+	quality = 4,
+	icon = "inv_shoulder_07",
+	buyPrice = 123156,
+	sellPrice = 24631,
+	reqLevel = 60,
+}
+t[16563] = {
+	name = L["Warlord's Leather Breastplate"],
+	quality = 4,
+	icon = "inv_chest_chain_16",
+	buyPrice = 164799,
+	sellPrice = 32959,
+	reqLevel = 60,
+}
+t[16564] = {
+	name = L["General's Leather Legguards"],
+	quality = 4,
+	icon = "inv_pants_06",
+	buyPrice = 142884,
+	sellPrice = 28576,
+	reqLevel = 60,
+}
+t[16565] = {
+	name = L["Warlord's Chain Chestpiece"],
+	quality = 4,
+	icon = "inv_chest_chain_11",
+	buyPrice = 199217,
+	sellPrice = 39843,
+	reqLevel = 60,
+}
+t[16566] = {
+	name = L["Warlord's Chain Helmet"],
+	quality = 4,
+	icon = "inv_helmet_09",
+	buyPrice = 149959,
+	sellPrice = 29991,
+	reqLevel = 60,
+}
+t[16567] = {
+	name = L["General's Chain Legguards"],
+	quality = 4,
+	icon = "inv_pants_mail_16",
+	buyPrice = 173333,
+	sellPrice = 34666,
+	reqLevel = 60,
+}
+t[16568] = {
+	name = L["Warlord's Chain Shoulders"],
+	quality = 4,
+	icon = "inv_shoulder_29",
+	buyPrice = 151709,
+	sellPrice = 30341,
+	reqLevel = 60,
+}
+t[16569] = {
+	name = L["General's Chain Sabatons"],
+	quality = 4,
+	icon = "inv_boots_plate_06",
+	buyPrice = 131526,
+	sellPrice = 26305,
+	reqLevel = 60,
+}
+t[16571] = {
+	name = L["General's Chain Gloves"],
+	quality = 4,
+	icon = "inv_gauntlets_11",
+	buyPrice = 81655,
+	sellPrice = 16331,
+	reqLevel = 60,
+}
+t[16573] = {
+	name = L["General's Mail Boots"],
+	quality = 4,
+	icon = "inv_boots_plate_06",
+	buyPrice = 123976,
+	sellPrice = 24795,
+	reqLevel = 60,
+}
+t[16574] = {
+	name = L["General's Mail Gauntlets"],
+	quality = 4,
+	icon = "inv_gauntlets_11",
+	buyPrice = 82591,
+	sellPrice = 16518,
+	reqLevel = 60,
+}
+t[16577] = {
+	name = L["Warlord's Mail Armor"],
+	quality = 4,
+	icon = "inv_chest_chain_11",
+	buyPrice = 193406,
+	sellPrice = 38681,
+	reqLevel = 60,
+}
+t[16578] = {
+	name = L["Warlord's Mail Helm"],
+	quality = 4,
+	icon = "inv_helmet_09",
+	buyPrice = 145586,
+	sellPrice = 29117,
+	reqLevel = 60,
+}
+t[16579] = {
+	name = L["General's Mail Leggings"],
+	quality = 4,
+	icon = "inv_pants_mail_15",
+	buyPrice = 168313,
+	sellPrice = 33662,
+	reqLevel = 60,
+}
+t[16580] = {
+	name = L["Warlord's Mail Spaulders"],
+	quality = 4,
+	icon = "inv_shoulder_29",
+	buyPrice = 147331,
+	sellPrice = 29466,
+	reqLevel = 60,
+}
+t[17586] = {
+	name = L["General's Dreadweave Boots"],
+	quality = 4,
+	icon = "inv_boots_05",
+	buyPrice = 81034,
+	sellPrice = 16206,
+	reqLevel = 60,
+}
+t[17588] = {
+	name = L["General's Dreadweave Gloves"],
+	quality = 4,
+	icon = "inv_gauntlets_19",
+	buyPrice = 54437,
+	sellPrice = 10887,
+	reqLevel = 60,
+}
+t[17590] = {
+	name = L["Warlord's Dreadweave Mantle"],
+	quality = 4,
+	icon = "inv_shoulder_19",
+	buyPrice = 95255,
+	sellPrice = 19051,
+	reqLevel = 60,
+}
+t[17591] = {
+	name = L["Warlord's Dreadweave Hood"],
+	quality = 4,
+	icon = "inv_helmet_08",
+	buyPrice = 95609,
+	sellPrice = 19121,
+	reqLevel = 60,
+}
+t[17592] = {
+	name = L["Warlord's Dreadweave Robe"],
+	quality = 4,
+	icon = "inv_chest_leather_01",
+	buyPrice = 127965,
+	sellPrice = 25593,
+	reqLevel = 60,
+}
+t[17593] = {
+	name = L["General's Dreadweave Pants"],
+	quality = 4,
+	icon = "inv_pants_07",
+	buyPrice = 110961,
+	sellPrice = 22192,
+	reqLevel = 60,
+}
+t[17618] = {
+	name = L["General's Satin Boots"],
+	quality = 4,
+	icon = "inv_boots_05",
+	buyPrice = 87023,
+	sellPrice = 17404,
+	reqLevel = 60,
+}
+t[17620] = {
+	name = L["General's Satin Gloves"],
+	quality = 4,
+	icon = "inv_gauntlets_27",
+	buyPrice = 58435,
+	sellPrice = 11687,
+	reqLevel = 60,
+}
+t[17622] = {
+	name = L["Warlord's Satin Mantle"],
+	quality = 4,
+	icon = "inv_shoulder_19",
+	buyPrice = 102188,
+	sellPrice = 20437,
+	reqLevel = 60,
+}
+t[17623] = {
+	name = L["Warlord's Satin Cowl"],
+	quality = 4,
+	icon = "inv_helmet_08",
+	buyPrice = 102553,
+	sellPrice = 20510,
+	reqLevel = 60,
+}
+t[17624] = {
+	name = L["Warlord's Satin Robes"],
+	quality = 4,
+	icon = "inv_chest_leather_01",
+	buyPrice = 137223,
+	sellPrice = 27444,
+	reqLevel = 60,
+}
+t[17625] = {
+	name = L["General's Satin Leggings"],
+	quality = 4,
+	icon = "inv_pants_07",
+	buyPrice = 118947,
+	sellPrice = 23789,
+	reqLevel = 60,
+}
+t[22843] = {
+	name = L["Blood Guard's Chain Greaves"],
+	quality = 3,
+	icon = "inv_boots_05",
+	buyPrice = 75422,
+	sellPrice = 15084,
+	reqLevel = 60,
+}
+t[22852] = {
+	name = L["Blood Guard's Dragonhide Treads"],
+	quality = 3,
+	icon = "inv_boots_08",
+	buyPrice = 59605,
+	sellPrice = 11921,
+	reqLevel = 60,
+}
+t[22855] = {
+	name = L["Blood Guard's Dreadweave Walkers"],
+	quality = 3,
+	icon = "inv_boots_05",
+	buyPrice = 47684,
+	sellPrice = 9536,
+	reqLevel = 60,
+}
+t[22856] = {
+	name = L["Blood Guard's Leather Walkers"],
+	quality = 3,
+	icon = "inv_boots_05",
+	buyPrice = 60961,
+	sellPrice = 12192,
+	reqLevel = 60,
+}
+t[22857] = {
+	name = L["Blood Guard's Mail Greaves"],
+	quality = 3,
+	icon = "inv_boots_07",
+	buyPrice = 73757,
+	sellPrice = 14751,
+	reqLevel = 60,
+}
+t[22858] = {
+	name = L["Blood Guard's Plate Greaves"],
+	quality = 3,
+	icon = "inv_boots_plate_09",
+	buyPrice = 49139,
+	sellPrice = 9827,
+	reqLevel = 60,
+}
+t[22859] = {
+	name = L["Blood Guard's Satin Walkers"],
+	quality = 3,
+	icon = "inv_boots_05",
+	buyPrice = 47684,
+	sellPrice = 9536,
+	reqLevel = 60,
+}
+t[22860] = {
+	name = L["Blood Guard's Silk Walkers"],
+	quality = 3,
+	icon = "inv_boots_05",
+	buyPrice = 49504,
+	sellPrice = 9900,
+	reqLevel = 60,
+}
+t[22862] = {
+	name = L["Blood Guard's Chain Vices"],
+	quality = 3,
+	icon = "inv_gauntlets_17",
+	buyPrice = 49869,
+	sellPrice = 9973,
+	reqLevel = 60,
+}
+t[22863] = {
+	name = L["Blood Guard's Dragonhide Grips"],
+	quality = 3,
+	icon = "inv_gauntlets_25",
+	buyPrice = 39737,
+	sellPrice = 7947,
+	reqLevel = 60,
+}
+t[22864] = {
+	name = L["Blood Guard's Leather Grips"],
+	quality = 3,
+	icon = "inv_gauntlets_15",
+	buyPrice = 41866,
+	sellPrice = 8373,
+	reqLevel = 60,
+}
+t[22865] = {
+	name = L["Blood Guard's Dreadweave Handwraps"],
+	quality = 3,
+	icon = "inv_gauntlets_19",
+	buyPrice = 33616,
+	sellPrice = 6723,
+	reqLevel = 60,
+}
+t[22867] = {
+	name = L["Blood Guard's Mail Vices"],
+	quality = 3,
+	icon = "inv_gauntlets_11",
+	buyPrice = 50789,
+	sellPrice = 10157,
+	reqLevel = 60,
+}
+t[22868] = {
+	name = L["Blood Guard's Plate Gauntlets"],
+	quality = 3,
+	icon = "inv_gauntlets_26",
+	buyPrice = 31789,
+	sellPrice = 6357,
+	reqLevel = 60,
+}
+t[22869] = {
+	name = L["Blood Guard's Satin Handwraps"],
+	quality = 3,
+	icon = "inv_gauntlets_17",
+	buyPrice = 34106,
+	sellPrice = 6821,
+	reqLevel = 60,
+}
+t[22870] = {
+	name = L["Blood Guard's Silk Handwraps"],
+	quality = 3,
+	icon = "inv_gauntlets_06",
+	buyPrice = 34226,
+	sellPrice = 6845,
+	reqLevel = 60,
+}
+t[22872] = {
+	name = L["Legionnaire's Plate Hauberk"],
+	quality = 3,
+	icon = "inv_chest_plate16",
+	buyPrice = 70603,
+	sellPrice = 14120,
+	reqLevel = 60,
+}
+t[22873] = {
+	name = L["Legionnaire's Plate Leggings"],
+	quality = 3,
+	icon = "inv_pants_06",
+	buyPrice = 70875,
+	sellPrice = 14175,
+	reqLevel = 60,
+}
+t[22874] = {
+	name = L["Legionnaire's Chain Hauberk"],
+	quality = 3,
+	icon = "inv_chest_chain_04",
+	buyPrice = 106709,
+	sellPrice = 21341,
+	reqLevel = 60,
+}
+t[22875] = {
+	name = L["Legionnaire's Chain Legguards"],
+	quality = 3,
+	icon = "inv_pants_03",
+	buyPrice = 107117,
+	sellPrice = 21423,
+	reqLevel = 60,
+}
+t[22876] = {
+	name = L["Legionnaire's Mail Hauberk"],
+	quality = 3,
+	icon = "inv_chest_chain_16",
+	buyPrice = 107525,
+	sellPrice = 21505,
+	reqLevel = 60,
+}
+t[22877] = {
+	name = L["Legionnaire's Dragonhide Chestpiece"],
+	quality = 3,
+	icon = "inv_chest_leather_07",
+	buyPrice = 89935,
+	sellPrice = 17987,
+	reqLevel = 60,
+}
+t[22878] = {
+	name = L["Legionnaire's Dragonhide Leggings"],
+	quality = 3,
+	icon = "inv_pants_06",
+	buyPrice = 90275,
+	sellPrice = 18055,
+	reqLevel = 60,
+}
+t[22879] = {
+	name = L["Legionnaire's Leather Chestpiece"],
+	quality = 3,
+	icon = "inv_chest_leather_05",
+	buyPrice = 90615,
+	sellPrice = 18123,
+	reqLevel = 60,
+}
+t[22880] = {
+	name = L["Legionnaire's Leather Legguards"],
+	quality = 3,
+	icon = "inv_pants_08",
+	buyPrice = 90955,
+	sellPrice = 18191,
+	reqLevel = 60,
+}
+t[22881] = {
+	name = L["Legionnaire's Dreadweave Legguards"],
+	quality = 3,
+	icon = "inv_pants_06",
+	buyPrice = 73028,
+	sellPrice = 14605,
+	reqLevel = 60,
+}
+t[22882] = {
+	name = L["Legionnaire's Satin Legguards"],
+	quality = 3,
+	icon = "inv_pants_11",
+	buyPrice = 73300,
+	sellPrice = 14660,
+	reqLevel = 60,
+}
+t[22883] = {
+	name = L["Legionnaire's Silk Legguards"],
+	quality = 3,
+	icon = "inv_pants_11",
+	buyPrice = 73572,
+	sellPrice = 14714,
+	reqLevel = 60,
+}
+t[22884] = {
+	name = L["Legionnaire's Dreadweave Tunic"],
+	quality = 3,
+	icon = "inv_chest_leather_01",
+	buyPrice = 73844,
+	sellPrice = 14768,
+	reqLevel = 60,
+}
+t[22885] = {
+	name = L["Legionnaire's Satin Tunic"],
+	quality = 3,
+	icon = "inv_chest_leather_01",
+	buyPrice = 74108,
+	sellPrice = 14821,
+	reqLevel = 60,
+}
+t[22886] = {
+	name = L["Legionnaire's Silk Tunic"],
+	quality = 3,
+	icon = "inv_chest_cloth_28",
+	buyPrice = 74380,
+	sellPrice = 14876,
+	reqLevel = 60,
+}
+t[22887] = {
+	name = L["Legionnaire's Mail Legguards"],
+	quality = 3,
+	icon = "inv_pants_09",
+	buyPrice = 111979,
+	sellPrice = 22395,
+	reqLevel = 60,
+}
+t[23243] = {
+	name = L["Champion's Plate Shoulders"],
+	quality = 3,
+	icon = "inv_shoulder_11",
+	buyPrice = 65791,
+	sellPrice = 13158,
+	reqLevel = 60,
+}
+t[23244] = {
+	name = L["Champion's Plate Helm"],
+	quality = 3,
+	icon = "inv_helmet_09",
+	buyPrice = 66027,
+	sellPrice = 13205,
+	reqLevel = 60,
+}
+t[23251] = {
+	name = L["Champion's Chain Helm"],
+	quality = 3,
+	icon = "inv_helmet_03",
+	buyPrice = 91920,
+	sellPrice = 18384,
+	reqLevel = 60,
+}
+t[23252] = {
+	name = L["Champion's Chain Shoulders"],
+	quality = 3,
+	icon = "inv_shoulder_01",
+	buyPrice = 92684,
+	sellPrice = 18536,
+	reqLevel = 60,
+}
+t[23253] = {
+	name = L["Champion's Dragonhide Headguard"],
+	quality = 3,
+	icon = "inv_helmet_09",
+	buyPrice = 77190,
+	sellPrice = 15438,
+	reqLevel = 60,
+}
+t[23254] = {
+	name = L["Champion's Dragonhide Shoulders"],
+	quality = 3,
+	icon = "inv_shoulder_07",
+	buyPrice = 77477,
+	sellPrice = 15495,
+	reqLevel = 60,
+}
+t[23255] = {
+	name = L["Champion's Dreadweave Cowl"],
+	quality = 3,
+	icon = "inv_helmet_08",
+	buyPrice = 62217,
+	sellPrice = 12443,
+	reqLevel = 60,
+}
+t[23256] = {
+	name = L["Champion's Dreadweave Spaulders"],
+	quality = 3,
+	icon = "inv_shoulder_01",
+	buyPrice = 62454,
+	sellPrice = 12490,
+	reqLevel = 60,
+}
+t[23257] = {
+	name = L["Champion's Leather Helm"],
+	quality = 3,
+	icon = "inv_helmet_09",
+	buyPrice = 78362,
+	sellPrice = 15672,
+	reqLevel = 60,
+}
+t[23258] = {
+	name = L["Champion's Leather Shoulders"],
+	quality = 3,
+	icon = "inv_shoulder_14",
+	buyPrice = 80763,
+	sellPrice = 16152,
+	reqLevel = 60,
+}
+t[23259] = {
+	name = L["Champion's Mail Headguard"],
+	quality = 3,
+	icon = "inv_helmet_09",
+	buyPrice = 97270,
+	sellPrice = 19454,
+	reqLevel = 60,
+}
+t[23260] = {
+	name = L["Champion's Mail Pauldrons"],
+	quality = 3,
+	icon = "inv_shoulder_04",
+	buyPrice = 98058,
+	sellPrice = 19611,
+	reqLevel = 60,
+}
+t[23261] = {
+	name = L["Champion's Satin Hood"],
+	quality = 3,
+	icon = "inv_helmet_17",
+	buyPrice = 65312,
+	sellPrice = 13062,
+	reqLevel = 60,
+}
+t[23262] = {
+	name = L["Champion's Satin Mantle"],
+	quality = 3,
+	icon = "inv_shoulder_01",
+	buyPrice = 65548,
+	sellPrice = 13109,
+	reqLevel = 60,
+}
+t[23263] = {
+	name = L["Champion's Silk Cowl"],
+	quality = 3,
+	icon = "inv_helmet_06",
+	buyPrice = 65784,
+	sellPrice = 13156,
+	reqLevel = 60,
+}
+t[23264] = {
+	name = L["Champion's Silk Mantle"],
+	quality = 3,
+	icon = "inv_shoulder_02",
+	buyPrice = 66020,
+	sellPrice = 13204,
+	reqLevel = 60,
+}
+t[220796] = {
+	name = L["Blood Guard's Plate Pauldrons"],
+	quality = 3,
+	icon = "inv_shoulder_23",
+	buyPrice = 89365,
+	sellPrice = 17873,
+	reqLevel = 50,
+}
+t[220798] = {
+	name = L["Stone Guard's Plate Leggings"],
+	quality = 3,
+	icon = "inv_pants_04",
+	buyPrice = 119381,
+	sellPrice = 23876,
+	reqLevel = 50,
+}
+t[220801] = {
+	name = L["Stone Guard's Plate Armor"],
+	quality = 3,
+	icon = "inv_chest_plate16",
+	buyPrice = 112655,
+	sellPrice = 22531,
+	reqLevel = 50,
+}
+t[220803] = {
+	name = L["Blood Guard's Plate Helm"],
+	quality = 3,
+	icon = "inv_helmet_12",
+	buyPrice = 96798,
+	sellPrice = 19360,
+	reqLevel = 50,
+}
+t[220820] = {
+	name = L["Blood Guard's Mail Helmet"],
+	quality = 3,
+	icon = "inv_helmet_01",
+	buyPrice = 83052,
+	sellPrice = 16610,
+	reqLevel = 50,
+}
+t[220821] = {
+	name = L["Blood Guard's Chain Helmet"],
+	quality = 3,
+	icon = "inv_helmet_01",
+	buyPrice = 83052,
+	sellPrice = 16610,
+	reqLevel = 50,
+}
+t[220823] = {
+	name = L["Blood Guard's Mail Epaulets"],
+	quality = 3,
+	icon = "inv_shoulder_22",
+	buyPrice = 88480,
+	sellPrice = 17696,
+	reqLevel = 50,
+}
+t[220824] = {
+	name = L["Blood Guard's Chain Epaulets"],
+	quality = 3,
+	icon = "inv_shoulder_22",
+	buyPrice = 88480,
+	sellPrice = 17696,
+	reqLevel = 50,
+}
+t[220826] = {
+	name = L["Stone Guard's Mail Armor"],
+	quality = 3,
+	icon = "inv_chest_chain_05",
+	buyPrice = 99535,
+	sellPrice = 19907,
+	reqLevel = 50,
+}
+t[220827] = {
+	name = L["Stone Guard's Chain Armor"],
+	quality = 3,
+	icon = "inv_chest_chain_05",
+	buyPrice = 99535,
+	sellPrice = 19907,
+	reqLevel = 50,
+}
+t[220833] = {
+	name = L["Stone Guard's Chain Legplates"],
+	quality = 3,
+	icon = "inv_pants_01",
+	buyPrice = 101548,
+	sellPrice = 20310,
+	reqLevel = 50,
+}
+t[220834] = {
+	name = L["Stone Guard's Mail Legplates"],
+	quality = 3,
+	icon = "inv_pants_01",
+	buyPrice = 101548,
+	sellPrice = 20310,
+	reqLevel = 50,
+}
+t[220838] = {
+	name = L["Stone Guard's Inscribed Chestpiece"],
+	quality = 3,
+	icon = "inv_chest_plate16",
+	buyPrice = 99535,
+	sellPrice = 19907,
+	reqLevel = 50,
+}
+t[220839] = {
+	name = L["Stone Guard's Inscribed Legplates"],
+	quality = 3,
+	icon = "inv_pants_06",
+	buyPrice = 101548,
+	sellPrice = 20310,
+	reqLevel = 50,
+}
+t[220841] = {
+	name = L["Blood Guard's Inscribed Shoulder Pads"],
+	quality = 3,
+	icon = "inv_shoulder_23",
+	buyPrice = 88480,
+	sellPrice = 17696,
+	reqLevel = 50,
+}
+t[220842] = {
+	name = L["Blood Guard's Inscribed Skullcap"],
+	quality = 3,
+	icon = "inv_helmet_12",
+	buyPrice = 83052,
+	sellPrice = 16610,
+	reqLevel = 50,
+}
+t[220844] = {
+	name = L["Stone Guard's Pulsing Breastplate"],
+	quality = 3,
+	icon = "inv_chest_chain_07",
+	buyPrice = 99535,
+	sellPrice = 19907,
+	reqLevel = 50,
+}
+t[220847] = {
+	name = L["Stone Guard's Pulsing Legplates"],
+	quality = 3,
+	icon = "inv_pants_06",
+	buyPrice = 101548,
+	sellPrice = 20310,
+	reqLevel = 50,
+}
+t[220848] = {
+	name = L["Blood Guard's Pulsing Helmet"],
+	quality = 3,
+	icon = "inv_helmet_12",
+	buyPrice = 83052,
+	sellPrice = 16610,
+	reqLevel = 50,
+}
+t[220849] = {
+	name = L["Blood Guard's Pulsing Shoulders"],
+	quality = 3,
+	icon = "inv_shoulder_23",
+	buyPrice = 88480,
+	sellPrice = 17696,
+	reqLevel = 50,
+}
+t[220851] = {
+	name = L["Blood Guard's Leather Headband"],
+	quality = 3,
+	icon = "inv_misc_bandage_11",
+	buyPrice = 68810,
+	sellPrice = 13762,
+	reqLevel = 50,
+}
+t[220853] = {
+	name = L["Blood Guard's Leather Shoulders"],
+	quality = 3,
+	icon = "inv_shoulder_15",
+	buyPrice = 70220,
+	sellPrice = 14044,
+	reqLevel = 50,
+}
+t[220855] = {
+	name = L["Stone Guard's Leather Armor"],
+	quality = 3,
+	icon = "inv_chest_leather_07",
+	buyPrice = 87160,
+	sellPrice = 17432,
+	reqLevel = 50,
+}
+t[220859] = {
+	name = L["Stone Guard's Leather Pants"],
+	quality = 3,
+	icon = "inv_pants_02",
+	buyPrice = 84126,
+	sellPrice = 16825,
+	reqLevel = 50,
+}
+t[220865] = {
+	name = L["Stone Guard's Crackling Leather Leggings"],
+	quality = 3,
+	icon = "inv_pants_06",
+	buyPrice = 84126,
+	sellPrice = 16825,
+	reqLevel = 50,
+}
+t[220869] = {
+	name = L["Stone Guard's Crackling Leather Tunic"],
+	quality = 3,
+	icon = "inv_chest_cloth_05",
+	buyPrice = 87160,
+	sellPrice = 17432,
+	reqLevel = 50,
+}
+t[220871] = {
+	name = L["Blood Guard's Crackling Leather Spaulders"],
+	quality = 3,
+	icon = "inv_shoulder_24",
+	buyPrice = 70220,
+	sellPrice = 14044,
+	reqLevel = 50,
+}
+t[220873] = {
+	name = L["Blood Guard's Crackling Leather Helmet"],
+	quality = 3,
+	icon = "inv_helmet_54",
+	buyPrice = 68810,
+	sellPrice = 13762,
+	reqLevel = 50,
+}
+t[220875] = {
+	name = L["Blood Guard's Restored Leather Helm"],
+	quality = 3,
+	icon = "inv_helmet_08",
+	buyPrice = 68810,
+	sellPrice = 13762,
+	reqLevel = 50,
+}
+t[220877] = {
+	name = L["Blood Guard's Restored Leather Spaulders"],
+	quality = 3,
+	icon = "inv_shoulder_23",
+	buyPrice = 70220,
+	sellPrice = 14044,
+	reqLevel = 50,
+}
+t[220879] = {
+	name = L["Stone Guard's Restored Leather Jerkin"],
+	quality = 3,
+	icon = "inv_chest_leather_05",
+	buyPrice = 87160,
+	sellPrice = 17432,
+	reqLevel = 50,
+}
+t[220883] = {
+	name = L["Stone Guard's Restored Leather Leggings"],
+	quality = 3,
+	icon = "inv_pants_06",
+	buyPrice = 84126,
+	sellPrice = 16825,
+	reqLevel = 50,
+}
+t[220899] = {
+	name = L["Blood Guard's Satin Cover"],
+	quality = 3,
+	icon = "inv_helmet_11",
+	buyPrice = 59340,
+	sellPrice = 11878,
+	reqLevel = 50,
+}
+t[220901] = {
+	name = L["Blood Guard's Satin Pads"],
+	quality = 3,
+	icon = "inv_shoulder_02",
+	buyPrice = 56078,
+	sellPrice = 11216,
+	reqLevel = 50,
+}
+t[220902] = {
+	name = L["Stone Guard's Satin Leggings"],
+	quality = 3,
+	icon = "inv_pants_13",
+	buyPrice = 69182,
+	sellPrice = 13836,
+	reqLevel = 50,
+}
+t[220903] = {
+	name = L["Stone Guard's Satin Armor"],
+	quality = 3,
+	icon = "inv_shirt_13",
+	buyPrice = 69182,
+	sellPrice = 13836,
+	reqLevel = 50,
+}
+t[220904] = {
+	name = L["Stone Guard's Dreadweave Vest"],
+	quality = 3,
+	icon = "inv_shirt_04",
+	buyPrice = 69182,
+	sellPrice = 13836,
+	reqLevel = 50,
+}
+t[220905] = {
+	name = L["Blood Guard's Dreadweave Mantle"],
+	quality = 3,
+	icon = "inv_shoulder_09",
+	buyPrice = 56078,
+	sellPrice = 11216,
+	reqLevel = 50,
+}
+t[220906] = {
+	name = L["Stone Guard's Dreadweave Leggings"],
+	quality = 3,
+	icon = "inv_pants_09",
+	buyPrice = 69182,
+	sellPrice = 13836,
+	reqLevel = 50,
+}
+t[220907] = {
+	name = L["Blood Guard's Dreadweave Hat"],
+	quality = 3,
+	icon = "inv_helmet_51",
+	buyPrice = 59340,
+	sellPrice = 11868,
+	reqLevel = 50,
+}
+t[227042] = {
+	name = L["Champion's Plate Shoulders"],
+	quality = 3,
+	icon = "inv_shoulder_11",
+	buyPrice = 65791,
+	sellPrice = 13158,
+	reqLevel = 60,
+}
+t[227043] = {
+	name = L["Champion's Plate Helm"],
+	quality = 3,
+	icon = "inv_helmet_09",
+	buyPrice = 66027,
+	sellPrice = 13205,
+	reqLevel = 60,
+}
+t[227048] = {
+	name = L["Legionnaire's Plate Leggings"],
+	quality = 3,
+	icon = "inv_pants_06",
+	buyPrice = 70875,
+	sellPrice = 14175,
+	reqLevel = 60,
+}
+t[227049] = {
+	name = L["Legionnaire's Plate Hauberk"],
+	quality = 3,
+	icon = "inv_chest_plate16",
+	buyPrice = 70603,
+	sellPrice = 14120,
+	reqLevel = 60,
+}
+t[227050] = {
+	name = L["Blood Guard's Plate Gauntlets"],
+	quality = 3,
+	icon = "inv_gauntlets_26",
+	buyPrice = 31789,
+	sellPrice = 6357,
+	reqLevel = 60,
+}
+t[227051] = {
+	name = L["Blood Guard's Plate Greaves"],
+	quality = 3,
+	icon = "inv_boots_plate_09",
+	buyPrice = 49139,
+	sellPrice = 9827,
+	reqLevel = 60,
+}
+t[227056] = {
+	name = L["Champion's Leather Shoulders"],
+	quality = 3,
+	icon = "inv_shoulder_14",
+	buyPrice = 80763,
+	sellPrice = 16152,
+	reqLevel = 60,
+}
+t[227057] = {
+	name = L["Champion's Leather Helm"],
+	quality = 3,
+	icon = "inv_helmet_09",
+	buyPrice = 78362,
+	sellPrice = 15672,
+	reqLevel = 60,
+}
+t[227059] = {
+	name = L["Legionnaire's Leather Legguards"],
+	quality = 3,
+	icon = "inv_pants_08",
+	buyPrice = 90955,
+	sellPrice = 18191,
+	reqLevel = 60,
+}
+t[227060] = {
+	name = L["Legionnaire's Leather Chestpiece"],
+	quality = 3,
+	icon = "inv_chest_leather_05",
+	buyPrice = 90615,
+	sellPrice = 18123,
+	reqLevel = 60,
+}
+t[227062] = {
+	name = L["Blood Guard's Leather Walkers"],
+	quality = 3,
+	icon = "inv_boots_05",
+	buyPrice = 60961,
+	sellPrice = 12192,
+	reqLevel = 60,
+}
+t[227063] = {
+	name = L["Blood Guard's Leather Grips"],
+	quality = 3,
+	icon = "inv_gauntlets_15",
+	buyPrice = 41866,
+	sellPrice = 8373,
+	reqLevel = 60,
+}
+t[227067] = {
+	name = L["Champion's Chain Helm"],
+	quality = 3,
+	icon = "inv_helmet_03",
+	buyPrice = 91920,
+	sellPrice = 18384,
+	reqLevel = 60,
+}
+t[227069] = {
+	name = L["Champion's Chain Shoulders"],
+	quality = 3,
+	icon = "inv_shoulder_01",
+	buyPrice = 92684,
+	sellPrice = 18536,
+	reqLevel = 60,
+}
+t[227071] = {
+	name = L["Legionnaire's Chain Hauberk"],
+	quality = 3,
+	icon = "inv_chest_chain_04",
+	buyPrice = 106709,
+	sellPrice = 21341,
+	reqLevel = 60,
+}
+t[227073] = {
+	name = L["Legionnaire's Chain Legguards"],
+	quality = 3,
+	icon = "inv_pants_03",
+	buyPrice = 107117,
+	sellPrice = 21423,
+	reqLevel = 60,
+}
+t[227074] = {
+	name = L["Blood Guard's Chain Greaves"],
+	quality = 3,
+	icon = "inv_boots_05",
+	buyPrice = 75422,
+	sellPrice = 15084,
+	reqLevel = 60,
+}
+t[227075] = {
+	name = L["Blood Guard's Chain Vices"],
+	quality = 3,
+	icon = "inv_gauntlets_17",
+	buyPrice = 49869,
+	sellPrice = 9973,
+	reqLevel = 60,
+}
+t[227078] = {
+	name = L["Champion's Chain Pauldrons"],
+	quality = 3,
+	icon = "inv_shoulder_01",
+	buyPrice = 92684,
+	sellPrice = 18536,
+	reqLevel = 60,
+}
+t[227079] = {
+	name = L["Legionnaire's Chain Legplates"],
+	quality = 3,
+	icon = "inv_pants_03",
+	buyPrice = 107117,
+	sellPrice = 21423,
+	reqLevel = 60,
+}
+t[227080] = {
+	name = L["Champion's Chain Greathelm"],
+	quality = 3,
+	icon = "inv_helmet_03",
+	buyPrice = 91920,
+	sellPrice = 18384,
+	reqLevel = 60,
+}
+t[227081] = {
+	name = L["Blood Guard's Chain Grips"],
+	quality = 3,
+	icon = "inv_gauntlets_17",
+	buyPrice = 49869,
+	sellPrice = 9973,
+	reqLevel = 60,
+}
+t[227082] = {
+	name = L["Blood Guard's Chain Sabatons"],
+	quality = 3,
+	icon = "inv_boots_05",
+	buyPrice = 75422,
+	sellPrice = 15084,
+	reqLevel = 60,
+}
+t[227083] = {
+	name = L["Legionnaire's Chain Armor"],
+	quality = 3,
+	icon = "inv_chest_chain_04",
+	buyPrice = 106709,
+	sellPrice = 21341,
+	reqLevel = 60,
+}
+t[227090] = {
+	name = L["Champion's Dreadweave Cowl"],
+	quality = 3,
+	icon = "inv_helmet_08",
+	buyPrice = 62217,
+	sellPrice = 12443,
+	reqLevel = 60,
+}
+t[227092] = {
+	name = L["Champion's Dreadweave Spaulders"],
+	quality = 3,
+	icon = "inv_shoulder_01",
+	buyPrice = 62454,
+	sellPrice = 12490,
+	reqLevel = 60,
+}
+t[227094] = {
+	name = L["Legionnaire's Dreadweave Tunic"],
+	quality = 3,
+	icon = "inv_chest_leather_01",
+	buyPrice = 73844,
+	sellPrice = 14768,
+	reqLevel = 60,
+}
+t[227097] = {
+	name = L["Legionnaire's Dreadweave Legguards"],
+	quality = 3,
+	icon = "inv_pants_06",
+	buyPrice = 73028,
+	sellPrice = 14605,
+	reqLevel = 60,
+}
+t[227098] = {
+	name = L["Blood Guard's Dreadweave Walkers"],
+	quality = 3,
+	icon = "inv_boots_05",
+	buyPrice = 47684,
+	sellPrice = 9536,
+	reqLevel = 60,
+}
+t[227099] = {
+	name = L["Blood Guard's Dreadweave Handwraps"],
+	quality = 3,
+	icon = "inv_gauntlets_19",
+	buyPrice = 33616,
+	sellPrice = 6723,
+	reqLevel = 60,
+}
+t[227104] = {
+	name = L["Champion's Silk Mantle"],
+	quality = 3,
+	icon = "inv_shoulder_02",
+	buyPrice = 66020,
+	sellPrice = 13204,
+	reqLevel = 60,
+}
+t[227105] = {
+	name = L["Champion's Silk Cowl"],
+	quality = 3,
+	icon = "inv_helmet_06",
+	buyPrice = 65784,
+	sellPrice = 13156,
+	reqLevel = 60,
+}
+t[227106] = {
+	name = L["Legionnaire's Silk Tunic"],
+	quality = 3,
+	icon = "inv_chest_cloth_28",
+	buyPrice = 74380,
+	sellPrice = 14876,
+	reqLevel = 60,
+}
+t[227107] = {
+	name = L["Legionnaire's Silk Legguards"],
+	quality = 3,
+	icon = "inv_pants_11",
+	buyPrice = 73572,
+	sellPrice = 14714,
+	reqLevel = 60,
+}
+t[227110] = {
+	name = L["Blood Guard's Silk Walkers"],
+	quality = 3,
+	icon = "inv_boots_05",
+	buyPrice = 49504,
+	sellPrice = 9900,
+	reqLevel = 60,
+}
+t[227111] = {
+	name = L["Blood Guard's Silk Handwraps"],
+	quality = 3,
+	icon = "inv_gauntlets_06",
+	buyPrice = 34226,
+	sellPrice = 6845,
+	reqLevel = 60,
+}
+t[227115] = {
+	name = L["Blood Guard's Silk Gauntlets"],
+	quality = 3,
+	icon = "inv_gauntlets_06",
+	buyPrice = 34226,
+	sellPrice = 6845,
+	reqLevel = 60,
+}
+t[227118] = {
+	name = L["Champion's Satin Hood"],
+	quality = 3,
+	icon = "inv_helmet_17",
+	buyPrice = 65312,
+	sellPrice = 13062,
+	reqLevel = 60,
+}
+t[227120] = {
+	name = L["Champion's Satin Mantle"],
+	quality = 3,
+	icon = "inv_shoulder_01",
+	buyPrice = 65548,
+	sellPrice = 13109,
+	reqLevel = 60,
+}
+t[227123] = {
+	name = L["Legionnaire's Satin Legguards"],
+	quality = 3,
+	icon = "inv_pants_11",
+	buyPrice = 73300,
+	sellPrice = 14660,
+	reqLevel = 60,
+}
+t[227124] = {
+	name = L["Legionnaire's Satin Tunic"],
+	quality = 3,
+	icon = "inv_chest_leather_01",
+	buyPrice = 74108,
+	sellPrice = 14821,
+	reqLevel = 60,
+}
+t[227126] = {
+	name = L["Blood Guard's Satin Handwraps"],
+	quality = 3,
+	icon = "inv_gauntlets_17",
+	buyPrice = 34106,
+	sellPrice = 6821,
+	reqLevel = 60,
+}
+t[227127] = {
+	name = L["Blood Guard's Satin Walkers"],
+	quality = 3,
+	icon = "inv_boots_05",
+	buyPrice = 47684,
+	sellPrice = 9536,
+	reqLevel = 60,
+}
+t[227130] = {
+	name = L["Champion's Satin Epaulets"],
+	quality = 3,
+	icon = "inv_shoulder_01",
+	buyPrice = 65548,
+	sellPrice = 13109,
+	reqLevel = 60,
+}
+t[227131] = {
+	name = L["Legionnaire's Satin Leggings"],
+	quality = 3,
+	icon = "inv_pants_11",
+	buyPrice = 73300,
+	sellPrice = 14660,
+	reqLevel = 60,
+}
+t[227132] = {
+	name = L["Champion's Satin Crown"],
+	quality = 3,
+	icon = "inv_helmet_17",
+	buyPrice = 65312,
+	sellPrice = 13062,
+	reqLevel = 60,
+}
+t[227133] = {
+	name = L["Blood Guard's Satin Grips"],
+	quality = 3,
+	icon = "inv_gauntlets_17",
+	buyPrice = 34106,
+	sellPrice = 6821,
+	reqLevel = 60,
+}
+t[227134] = {
+	name = L["Blood Guard's Satin Treads"],
+	quality = 3,
+	icon = "inv_boots_05",
+	buyPrice = 47684,
+	sellPrice = 9536,
+	reqLevel = 60,
+}
+t[227135] = {
+	name = L["Legionnaire's Satin Robe"],
+	quality = 3,
+	icon = "inv_chest_leather_01",
+	buyPrice = 74108,
+	sellPrice = 14821,
+	reqLevel = 60,
+}
+t[227154] = {
+	name = L["Champion's Mail Pauldrons"],
+	quality = 3,
+	icon = "inv_shoulder_04",
+	buyPrice = 98058,
+	sellPrice = 19611,
+	reqLevel = 60,
+}
+t[227155] = {
+	name = L["Champion's Mail Headguard"],
+	quality = 3,
+	icon = "inv_helmet_09",
+	buyPrice = 97270,
+	sellPrice = 19454,
+	reqLevel = 60,
+}
+t[227156] = {
+	name = L["Legionnaire's Mail Legguards"],
+	quality = 3,
+	icon = "inv_pants_09",
+	buyPrice = 111979,
+	sellPrice = 22395,
+	reqLevel = 60,
+}
+t[227157] = {
+	name = L["Legionnaire's Mail Hauberk"],
+	quality = 3,
+	icon = "inv_chest_chain_16",
+	buyPrice = 107525,
+	sellPrice = 21505,
+	reqLevel = 60,
+}
+t[227158] = {
+	name = L["Blood Guard's Mail Greaves"],
+	quality = 3,
+	icon = "inv_boots_07",
+	buyPrice = 73757,
+	sellPrice = 14751,
+	reqLevel = 60,
+}
+t[227159] = {
+	name = L["Blood Guard's Mail Vices"],
+	quality = 3,
+	icon = "inv_gauntlets_11",
+	buyPrice = 50789,
+	sellPrice = 10157,
+	reqLevel = 60,
+}
+t[227160] = {
+	name = L["Champion's Mail Spaulders"],
+	quality = 3,
+	icon = "inv_shoulder_04",
+	buyPrice = 98058,
+	sellPrice = 19611,
+	reqLevel = 60,
+}
+t[227161] = {
+	name = L["Legionnaire's Mail Leggings"],
+	quality = 3,
+	icon = "inv_pants_09",
+	buyPrice = 111979,
+	sellPrice = 22395,
+	reqLevel = 60,
+}
+t[227162] = {
+	name = L["Champion's Mail Helm"],
+	quality = 3,
+	icon = "inv_helmet_09",
+	buyPrice = 97270,
+	sellPrice = 19454,
+	reqLevel = 60,
+}
+t[227163] = {
+	name = L["Blood Guard's Mail Gauntlets"],
+	quality = 3,
+	icon = "inv_gauntlets_11",
+	buyPrice = 50789,
+	sellPrice = 10157,
+	reqLevel = 60,
+}
+t[227164] = {
+	name = L["Blood Guard's Mail Sabatons"],
+	quality = 3,
+	icon = "inv_boots_07",
+	buyPrice = 73757,
+	sellPrice = 14751,
+	reqLevel = 60,
+}
+t[227165] = {
+	name = L["Legionnaire's Mail Breastplate"],
+	quality = 3,
+	icon = "inv_chest_chain_16",
+	buyPrice = 107525,
+	sellPrice = 21505,
+	reqLevel = 60,
+}
+t[227166] = {
+	name = L["Champion's Mail Epaulets"],
+	quality = 3,
+	icon = "inv_shoulder_04",
+	buyPrice = 98058,
+	sellPrice = 19611,
+	reqLevel = 60,
+}
+t[227167] = {
+	name = L["Legionnaire's Mail Pants"],
+	quality = 3,
+	icon = "inv_pants_09",
+	buyPrice = 111979,
+	sellPrice = 22395,
+	reqLevel = 60,
+}
+t[227168] = {
+	name = L["Champion's Mail Skullcap"],
+	quality = 3,
+	icon = "inv_helmet_09",
+	buyPrice = 97270,
+	sellPrice = 19454,
+	reqLevel = 60,
+}
+t[227169] = {
+	name = L["Blood Guard's Mail Gloves"],
+	quality = 3,
+	icon = "inv_gauntlets_11",
+	buyPrice = 50789,
+	sellPrice = 10157,
+	reqLevel = 60,
+}
+t[227170] = {
+	name = L["Blood Guard's Mail Boots"],
+	quality = 3,
+	icon = "inv_boots_07",
+	buyPrice = 73757,
+	sellPrice = 14751,
+	reqLevel = 60,
+}
+t[227171] = {
+	name = L["Legionnaire's Mail Chestguard"],
+	quality = 3,
+	icon = "inv_chest_chain_16",
+	buyPrice = 107525,
+	sellPrice = 21505,
+	reqLevel = 60,
+}
+t[227174] = {
+	name = L["Champion's Dragonhide Headguard"],
+	quality = 3,
+	icon = "inv_helmet_09",
+	buyPrice = 77190,
+	sellPrice = 15438,
+	reqLevel = 60,
+}
+t[227175] = {
+	name = L["Champion's Dragonhide Shoulders"],
+	quality = 3,
+	icon = "inv_shoulder_07",
+	buyPrice = 77477,
+	sellPrice = 15495,
+	reqLevel = 60,
+}
+t[227177] = {
+	name = L["Legionnaire's Dragonhide Leggings"],
+	quality = 3,
+	icon = "inv_pants_06",
+	buyPrice = 90275,
+	sellPrice = 18055,
+	reqLevel = 60,
+}
+t[227179] = {
+	name = L["Legionnaire's Dragonhide Chestpiece"],
+	quality = 3,
+	icon = "inv_chest_leather_07",
+	buyPrice = 89935,
+	sellPrice = 17987,
+	reqLevel = 60,
+}
+t[227180] = {
+	name = L["Blood Guard's Dragonhide Grips"],
+	quality = 3,
+	icon = "inv_gauntlets_25",
+	buyPrice = 39737,
+	sellPrice = 7947,
+	reqLevel = 60,
+}
+t[227181] = {
+	name = L["Blood Guard's Dragonhide Treads"],
+	quality = 3,
+	icon = "inv_boots_08",
+	buyPrice = 59605,
+	sellPrice = 11921,
+	reqLevel = 60,
+}
+t[227184] = {
+	name = L["Champion's Dragonhide Spaulders"],
+	quality = 3,
+	icon = "inv_shoulder_07",
+	buyPrice = 77477,
+	sellPrice = 15495,
+	reqLevel = 60,
+}
+t[227185] = {
+	name = L["Legionnaire's Dragonhide Pants"],
+	quality = 3,
+	icon = "inv_pants_06",
+	buyPrice = 90275,
+	sellPrice = 18055,
+	reqLevel = 60,
+}
+t[227186] = {
+	name = L["Champion's Dragonhide Helm"],
+	quality = 3,
+	icon = "inv_helmet_09",
+	buyPrice = 77190,
+	sellPrice = 15438,
+	reqLevel = 60,
+}
+t[227187] = {
+	name = L["Blood Guard's Dragonhide Gloves"],
+	quality = 3,
+	icon = "inv_gauntlets_25",
+	buyPrice = 39737,
+	sellPrice = 7947,
+	reqLevel = 60,
+}
+t[227188] = {
+	name = L["Blood Guard's Dragonhide Boots"],
+	quality = 3,
+	icon = "inv_boots_08",
+	buyPrice = 59605,
+	sellPrice = 11921,
+	reqLevel = 60,
+}
+t[227189] = {
+	name = L["Legionnaire's Dragonhide Armor"],
+	quality = 3,
+	icon = "inv_chest_leather_07",
+	buyPrice = 89935,
+	sellPrice = 17987,
+	reqLevel = 60,
+}
+t[227202] = {
+	name = L["Legionnaire's Dragonhide Tunic"],
+	quality = 3,
+	icon = "inv_chest_leather_07",
+	buyPrice = 89935,
+	sellPrice = 17987,
+	reqLevel = 60,
+}
+t[227203] = {
+	name = L["Blood Guard's Dragonhide Greaves"],
+	quality = 3,
+	icon = "inv_boots_08",
+	buyPrice = 59605,
+	sellPrice = 11921,
+	reqLevel = 60,
+}
+t[227204] = {
+	name = L["Blood Guard's Dragonhide Gauntlets"],
+	quality = 3,
+	icon = "inv_gauntlets_25",
+	buyPrice = 39737,
+	sellPrice = 7947,
+	reqLevel = 60,
+}
+t[227205] = {
+	name = L["Champion's Dragonhide Headdress"],
+	quality = 3,
+	icon = "inv_helmet_09",
+	buyPrice = 77190,
+	sellPrice = 15438,
+	reqLevel = 60,
+}
+t[227206] = {
+	name = L["Legionnaire's Dragonhide Legguards"],
+	quality = 3,
+	icon = "inv_pants_06",
+	buyPrice = 90275,
+	sellPrice = 18055,
+	reqLevel = 60,
+}
+t[227207] = {
+	name = L["Champion's Dragonhide Pauldrons"],
+	quality = 3,
+	icon = "inv_shoulder_07",
+	buyPrice = 77477,
+	sellPrice = 15495,
+	reqLevel = 60,
+}
+t[231530] = {
+	name = L["Warlord's Plate Armor"],
+	quality = 4,
+	icon = "inv_chest_plate16",
+	buyPrice = 130894,
+	sellPrice = 26178,
+	reqLevel = 60,
+}
+t[231531] = {
+	name = L["General's Plate Boots"],
+	quality = 4,
+	icon = "inv_boots_plate_04",
+	buyPrice = 86054,
+	sellPrice = 17210,
+	reqLevel = 60,
+}
+t[231532] = {
+	name = L["General's Plate Gauntlets"],
+	quality = 4,
+	icon = "inv_gauntlets_10",
+	buyPrice = 57993,
+	sellPrice = 11598,
+	reqLevel = 60,
+}
+t[231533] = {
+	name = L["General's Plate Leggings"],
+	quality = 4,
+	icon = "inv_pants_04",
+	buyPrice = 113910,
+	sellPrice = 22782,
+	reqLevel = 60,
+}
+t[231534] = {
+	name = L["Warlord's Plate Shoulders"],
+	quality = 4,
+	icon = "inv_shoulder_11",
+	buyPrice = 99253,
+	sellPrice = 19850,
+	reqLevel = 60,
+}
+t[231535] = {
+	name = L["Warlord's Plate Headpiece"],
+	quality = 4,
+	icon = "inv_helmet_09",
+	buyPrice = 98535,
+	sellPrice = 19707,
+	reqLevel = 60,
+}
+t[231549] = {
+	name = L["Warlord's Leather Breastplate"],
+	quality = 4,
+	icon = "inv_chest_chain_16",
+	buyPrice = 164799,
+	sellPrice = 32959,
+	reqLevel = 60,
+}
+t[231551] = {
+	name = L["Warlord's Leather Spaulders"],
+	quality = 4,
+	icon = "inv_shoulder_07",
+	buyPrice = 123156,
+	sellPrice = 24631,
+	reqLevel = 60,
+}
+t[231552] = {
+	name = L["General's Leather Treads"],
+	quality = 4,
+	icon = "inv_boots_08",
+	buyPrice = 104823,
+	sellPrice = 20964,
+	reqLevel = 60,
+}
+t[231553] = {
+	name = L["Warlord's Leather Helm"],
+	quality = 4,
+	icon = "inv_helmet_09",
+	buyPrice = 122700,
+	sellPrice = 24540,
+	reqLevel = 60,
+}
+t[231554] = {
+	name = L["General's Leather Legguards"],
+	quality = 4,
+	icon = "inv_pants_06",
+	buyPrice = 142884,
+	sellPrice = 28576,
+	reqLevel = 60,
+}
+t[231555] = {
+	name = L["General's Leather Mitts"],
+	quality = 4,
+	icon = "inv_gauntlets_25",
+	buyPrice = 70400,
+	sellPrice = 14080,
+	reqLevel = 60,
+}
+t[231564] = {
+	name = L["General's Chain Sabatons"],
+	quality = 4,
+	icon = "inv_boots_plate_06",
+	buyPrice = 131526,
+	sellPrice = 26305,
+	reqLevel = 60,
+}
+t[231565] = {
+	name = L["Warlord's Chain Pauldrons"],
+	quality = 4,
+	icon = "inv_shoulder_29",
+	buyPrice = 151709,
+	sellPrice = 30341,
+	reqLevel = 60,
+}
+t[231566] = {
+	name = L["Warlord's Chain Armor"],
+	quality = 4,
+	icon = "inv_chest_chain_11",
+	buyPrice = 199217,
+	sellPrice = 39843,
+	reqLevel = 60,
+}
+t[231567] = {
+	name = L["General's Chain Legplates"],
+	quality = 4,
+	icon = "inv_pants_mail_16",
+	buyPrice = 173333,
+	sellPrice = 34666,
+	reqLevel = 60,
+}
+t[231568] = {
+	name = L["Warlord's Chain Greathelm"],
+	quality = 4,
+	icon = "inv_helmet_09",
+	buyPrice = 149959,
+	sellPrice = 29991,
+	reqLevel = 60,
+}
+t[231569] = {
+	name = L["General's Chain Grips"],
+	quality = 4,
+	icon = "inv_gauntlets_11",
+	buyPrice = 81655,
+	sellPrice = 16331,
+	reqLevel = 60,
+}
+t[231570] = {
+	name = L["General's Chain Greaves"],
+	quality = 4,
+	icon = "inv_boots_plate_06",
+	buyPrice = 131526,
+	sellPrice = 26305,
+	reqLevel = 60,
+}
+t[231571] = {
+	name = L["Warlord's Chain Helm"],
+	quality = 4,
+	icon = "inv_helmet_09",
+	buyPrice = 149959,
+	sellPrice = 29991,
+	reqLevel = 60,
+}
+t[231572] = {
+	name = L["Warlord's Chain Shoulders"],
+	quality = 4,
+	icon = "inv_shoulder_29",
+	buyPrice = 151709,
+	sellPrice = 30341,
+	reqLevel = 60,
+}
+t[231573] = {
+	name = L["Warlord's Chain Hauberk"],
+	quality = 4,
+	icon = "inv_chest_chain_11",
+	buyPrice = 199217,
+	sellPrice = 39843,
+	reqLevel = 60,
+}
+t[231574] = {
+	name = L["General's Chain Legguards"],
+	quality = 4,
+	icon = "inv_pants_mail_16",
+	buyPrice = 173333,
+	sellPrice = 34666,
+	reqLevel = 60,
+}
+t[231575] = {
+	name = L["General's Chain Vices"],
+	quality = 4,
+	icon = "inv_gauntlets_11",
+	buyPrice = 81655,
+	sellPrice = 16331,
+	reqLevel = 60,
+}
+t[231588] = {
+	name = L["General's Dreadweave Pants"],
+	quality = 4,
+	icon = "inv_pants_07",
+	buyPrice = 110961,
+	sellPrice = 22192,
+	reqLevel = 60,
+}
+t[231589] = {
+	name = L["General's Dreadweave Gloves"],
+	quality = 4,
+	icon = "inv_gauntlets_19",
+	buyPrice = 54437,
+	sellPrice = 10887,
+	reqLevel = 60,
+}
+t[231590] = {
+	name = L["Warlord's Dreadweave Hood"],
+	quality = 4,
+	icon = "inv_helmet_08",
+	buyPrice = 95609,
+	sellPrice = 19121,
+	reqLevel = 60,
+}
+t[231591] = {
+	name = L["Warlord's Dreadweave Robe"],
+	quality = 4,
+	icon = "inv_chest_leather_01",
+	buyPrice = 127965,
+	sellPrice = 25593,
+	reqLevel = 60,
+}
+t[231592] = {
+	name = L["Warlord's Dreadweave Mantle"],
+	quality = 4,
+	icon = "inv_shoulder_19",
+	buyPrice = 95255,
+	sellPrice = 19051,
+	reqLevel = 60,
+}
+t[231593] = {
+	name = L["General's Dreadweave Boots"],
+	quality = 4,
+	icon = "inv_boots_05",
+	buyPrice = 81034,
+	sellPrice = 16206,
+	reqLevel = 60,
+}
+t[231594] = {
+	name = L["Warlord's Silk Amice"],
+	quality = 4,
+	icon = "inv_shoulder_19",
+	buyPrice = 93758,
+	sellPrice = 18751,
+	reqLevel = 60,
+}
+t[231595] = {
+	name = L["General's Silk Trousers"],
+	quality = 4,
+	icon = "inv_pants_07",
+	buyPrice = 118504,
+	sellPrice = 23700,
+	reqLevel = 60,
+}
+t[231596] = {
+	name = L["Warlord's Silk Raiment"],
+	quality = 4,
+	icon = "inv_chest_leather_01",
+	buyPrice = 137669,
+	sellPrice = 27533,
+	reqLevel = 60,
+}
+t[231597] = {
+	name = L["General's Silk Boots"],
+	quality = 4,
+	icon = "inv_boots_05",
+	buyPrice = 84182,
+	sellPrice = 16836,
+	reqLevel = 60,
+}
+t[231599] = {
+	name = L["General's Silk Gauntlets"],
+	quality = 4,
+	icon = "inv_gauntlets_19",
+	buyPrice = 56325,
+	sellPrice = 11265,
+	reqLevel = 60,
+}
+t[231600] = {
+	name = L["General's Silk Handwraps"],
+	quality = 4,
+	icon = "inv_gauntlets_19",
+	buyPrice = 56325,
+	sellPrice = 11265,
+	reqLevel = 60,
+}
+t[231601] = {
+	name = L["Warlord's Silk Cowl"],
+	quality = 4,
+	icon = "inv_helmet_08",
+	buyPrice = 102523,
+	sellPrice = 20504,
+	reqLevel = 60,
+}
+t[231610] = {
+	name = L["General's Satin Treads"],
+	quality = 4,
+	icon = "inv_boots_05",
+	buyPrice = 87023,
+	sellPrice = 17404,
+	reqLevel = 60,
+}
+t[231611] = {
+	name = L["Warlord's Satin Epaulets"],
+	quality = 4,
+	icon = "inv_shoulder_19",
+	buyPrice = 102188,
+	sellPrice = 20437,
+	reqLevel = 60,
+}
+t[231612] = {
+	name = L["Warlord's Satin Robes"],
+	quality = 4,
+	icon = "inv_chest_leather_01",
+	buyPrice = 137223,
+	sellPrice = 27444,
+	reqLevel = 60,
+}
+t[231613] = {
+	name = L["General's Satin Grips"],
+	quality = 4,
+	icon = "inv_gauntlets_27",
+	buyPrice = 58435,
+	sellPrice = 11687,
+	reqLevel = 60,
+}
+t[231614] = {
+	name = L["General's Satin Leggings"],
+	quality = 4,
+	icon = "inv_pants_07",
+	buyPrice = 118947,
+	sellPrice = 23789,
+	reqLevel = 60,
+}
+t[231615] = {
+	name = L["Warlord's Satin Crown"],
+	quality = 4,
+	icon = "inv_helmet_08",
+	buyPrice = 102553,
+	sellPrice = 20510,
+	reqLevel = 60,
+}
+t[231630] = {
+	name = L["General's Satin Walkers"],
+	quality = 4,
+	icon = "inv_boots_05",
+	buyPrice = 87023,
+	sellPrice = 17404,
+	reqLevel = 60,
+}
+t[231631] = {
+	name = L["Warlord's Satin Mantle"],
+	quality = 4,
+	icon = "inv_shoulder_19",
+	buyPrice = 102188,
+	sellPrice = 20437,
+	reqLevel = 60,
+}
+t[231632] = {
+	name = L["Warlord's Satin Tunic"],
+	quality = 4,
+	icon = "inv_chest_leather_01",
+	buyPrice = 137223,
+	sellPrice = 27444,
+	reqLevel = 60,
+}
+t[231633] = {
+	name = L["General's Satin Handwraps"],
+	quality = 4,
+	icon = "inv_gauntlets_27",
+	buyPrice = 58435,
+	sellPrice = 11687,
+	reqLevel = 60,
+}
+t[231634] = {
+	name = L["General's Satin Legguards"],
+	quality = 4,
+	icon = "inv_pants_07",
+	buyPrice = 118947,
+	sellPrice = 23789,
+	reqLevel = 60,
+}
+t[231635] = {
+	name = L["Warlord's Satin Hood"],
+	quality = 4,
+	icon = "inv_helmet_08",
+	buyPrice = 102553,
+	sellPrice = 20510,
+	reqLevel = 60,
+}
+t[231653] = {
+	name = L["Warlord's Mail Hauberk"],
+	quality = 4,
+	icon = "inv_chest_chain_11",
+	buyPrice = 193406,
+	sellPrice = 38681,
+	reqLevel = 60,
+}
+t[231654] = {
+	name = L["Warlord's Mail Pauldrons"],
+	quality = 4,
+	icon = "inv_shoulder_29",
+	buyPrice = 147331,
+	sellPrice = 29466,
+	reqLevel = 60,
+}
+t[231655] = {
+	name = L["General's Mail Vices"],
+	quality = 4,
+	icon = "inv_gauntlets_11",
+	buyPrice = 82591,
+	sellPrice = 16518,
+	reqLevel = 60,
+}
+t[231656] = {
+	name = L["General's Mail Greaves"],
+	quality = 4,
+	icon = "inv_boots_plate_06",
+	buyPrice = 123976,
+	sellPrice = 24795,
+	reqLevel = 60,
+}
+t[231657] = {
+	name = L["Warlord's Mail Headguard"],
+	quality = 4,
+	icon = "inv_helmet_09",
+	buyPrice = 145586,
+	sellPrice = 29117,
+	reqLevel = 60,
+}
+t[231658] = {
+	name = L["General's Mail Legguards"],
+	quality = 4,
+	icon = "inv_pants_mail_15",
+	buyPrice = 168313,
+	sellPrice = 33662,
+	reqLevel = 60,
+}
+t[231659] = {
+	name = L["Warlord's Mail Spaulders"],
+	quality = 4,
+	icon = "inv_shoulder_29",
+	buyPrice = 147331,
+	sellPrice = 29466,
+	reqLevel = 60,
+}
+t[231660] = {
+	name = L["General's Mail Gauntlets"],
+	quality = 4,
+	icon = "inv_gauntlets_11",
+	buyPrice = 82591,
+	sellPrice = 16518,
+	reqLevel = 60,
+}
+t[231661] = {
+	name = L["General's Mail Sabatons"],
+	quality = 4,
+	icon = "inv_boots_plate_06",
+	buyPrice = 123976,
+	sellPrice = 24795,
+	reqLevel = 60,
+}
+t[231662] = {
+	name = L["Warlord's Mail Breastplate"],
+	quality = 4,
+	icon = "inv_chest_chain_11",
+	buyPrice = 193406,
+	sellPrice = 38681,
+	reqLevel = 60,
+}
+t[231663] = {
+	name = L["Warlord's Mail Helm"],
+	quality = 4,
+	icon = "inv_helmet_09",
+	buyPrice = 145586,
+	sellPrice = 29117,
+	reqLevel = 60,
+}
+t[231664] = {
+	name = L["General's Mail Leggings"],
+	quality = 4,
+	icon = "inv_pants_mail_15",
+	buyPrice = 168313,
+	sellPrice = 33662,
+	reqLevel = 60,
+}
+t[231665] = {
+	name = L["Warlord's Mail Epaulets"],
+	quality = 4,
+	icon = "inv_shoulder_29",
+	buyPrice = 147331,
+	sellPrice = 29466,
+	reqLevel = 60,
+}
+t[231666] = {
+	name = L["General's Mail Gloves"],
+	quality = 4,
+	icon = "inv_gauntlets_11",
+	buyPrice = 82591,
+	sellPrice = 16518,
+	reqLevel = 60,
+}
+t[231667] = {
+	name = L["General's Mail Boots"],
+	quality = 4,
+	icon = "inv_boots_plate_06",
+	buyPrice = 123976,
+	sellPrice = 24795,
+	reqLevel = 60,
+}
+t[231668] = {
+	name = L["Warlord's Mail Chestguard"],
+	quality = 4,
+	icon = "inv_chest_chain_11",
+	buyPrice = 193406,
+	sellPrice = 38681,
+	reqLevel = 60,
+}
+t[231669] = {
+	name = L["Warlord's Mail Skullcap"],
+	quality = 4,
+	icon = "inv_helmet_09",
+	buyPrice = 145586,
+	sellPrice = 29117,
+	reqLevel = 60,
+}
+t[231670] = {
+	name = L["General's Mail Pants"],
+	quality = 4,
+	icon = "inv_pants_mail_15",
+	buyPrice = 168313,
+	sellPrice = 33662,
+	reqLevel = 60,
+}
+t[231671] = {
+	name = L["General's Dragonhide Greaves"],
+	quality = 4,
+	icon = "inv_boots_08",
+	buyPrice = 111087,
+	sellPrice = 22217,
+	reqLevel = 60,
+}
+t[231672] = {
+	name = L["Warlord's Dragonhide Pauldrons"],
+	quality = 4,
+	icon = "inv_shoulder_07",
+	buyPrice = 127243,
+	sellPrice = 25448,
+	reqLevel = 60,
+}
+t[231673] = {
+	name = L["General's Dragonhide Legguards"],
+	quality = 4,
+	icon = "inv_pants_06",
+	buyPrice = 147067,
+	sellPrice = 29413,
+	reqLevel = 60,
+}
+t[231674] = {
+	name = L["Warlord's Dragonhide Tunic"],
+	quality = 4,
+	icon = "inv_chest_chain_16",
+	buyPrice = 168443,
+	sellPrice = 33688,
+	reqLevel = 60,
+}
+t[231675] = {
+	name = L["Warlord's Dragonhide Headdress"],
+	quality = 4,
+	icon = "inv_helmet_09",
+	buyPrice = 126788,
+	sellPrice = 25357,
+	reqLevel = 60,
+}
+t[231676] = {
+	name = L["General's Dragonhide Gauntlets"],
+	quality = 4,
+	icon = "inv_gauntlets_25",
+	buyPrice = 69095,
+	sellPrice = 13819,
+	reqLevel = 60,
+}
+t[231677] = {
+	name = L["General's Dragonhide Gloves"],
+	quality = 4,
+	icon = "inv_gauntlets_25",
+	buyPrice = 69095,
+	sellPrice = 13819,
+	reqLevel = 60,
+}
+t[231678] = {
+	name = L["Warlord's Dragonhide Helm"],
+	quality = 4,
+	icon = "inv_helmet_09",
+	buyPrice = 126788,
+	sellPrice = 25357,
+	reqLevel = 60,
+}
+t[231679] = {
+	name = L["Warlord's Dragonhide Armor"],
+	quality = 4,
+	icon = "inv_chest_chain_16",
+	buyPrice = 168443,
+	sellPrice = 33688,
+	reqLevel = 60,
+}
+t[231680] = {
+	name = L["General's Dragonhide Pants"],
+	quality = 4,
+	icon = "inv_pants_06",
+	buyPrice = 147067,
+	sellPrice = 29413,
+	reqLevel = 60,
+}
+t[231681] = {
+	name = L["Warlord's Dragonhide Spaulders"],
+	quality = 4,
+	icon = "inv_shoulder_07",
+	buyPrice = 127243,
+	sellPrice = 25448,
+	reqLevel = 60,
+}
+t[231682] = {
+	name = L["General's Dragonhide Boots"],
+	quality = 4,
+	icon = "inv_boots_08",
+	buyPrice = 111087,
+	sellPrice = 22217,
+	reqLevel = 60,
+}
+t[231683] = {
+	name = L["General's Dragonhide Treads"],
+	quality = 4,
+	icon = "inv_boots_08",
+	buyPrice = 111087,
+	sellPrice = 22217,
+	reqLevel = 60,
+}
+t[231684] = {
+	name = L["Warlord's Dragonhide Shoulders"],
+	quality = 4,
+	icon = "inv_shoulder_07",
+	buyPrice = 127243,
+	sellPrice = 25448,
+	reqLevel = 60,
+}
+t[231685] = {
+	name = L["General's Dragonhide Leggings"],
+	quality = 4,
+	icon = "inv_pants_06",
+	buyPrice = 147067,
+	sellPrice = 29413,
+	reqLevel = 60,
+}
+t[231686] = {
+	name = L["Warlord's Dragonhide Chestpiece"],
+	quality = 4,
+	icon = "inv_chest_chain_16",
+	buyPrice = 168443,
+	sellPrice = 33688,
+	reqLevel = 60,
+}
+t[231687] = {
+	name = L["Warlord's Dragonhide Headguard"],
+	quality = 4,
+	icon = "inv_helmet_09",
+	buyPrice = 126788,
+	sellPrice = 25357,
+	reqLevel = 60,
+}
+t[231688] = {
+	name = L["General's Dragonhide Grips"],
+	quality = 4,
+	icon = "inv_gauntlets_25",
+	buyPrice = 69095,
+	sellPrice = 13819,
+	reqLevel = 60,
+}
+t[272453] = {
+	name = L["Premier Magus Footwraps"],
+	quality = 3,
+	icon = "inv_boots_05",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272454] = {
+	name = L["Premier Magus Cuffs"],
+	quality = 3,
+	icon = "inv_bracer_07",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272455] = {
+	name = L["Premier Magus Gloves"],
+	quality = 3,
+	icon = "inv_gauntlets_06",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272456] = {
+	name = L["Premier Magus Belt"],
+	quality = 3,
+	icon = "inv_belt_13",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272457] = {
+	name = L["Premier Magus Hood"],
+	quality = 3,
+	icon = "inv_helmet_06",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272458] = {
+	name = L["Premier Magus Pants"],
+	quality = 3,
+	icon = "inv_pants_11",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272459] = {
+	name = L["Premier Magus Robes"],
+	quality = 3,
+	icon = "inv_chest_cloth_28",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272461] = {
+	name = L["Premier Kodohide Armguards"],
+	quality = 3,
+	icon = "inv_bracer_03",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272462] = {
+	name = L["Premier Dragonhide Boots"],
+	quality = 3,
+	icon = "inv_boots_08",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272463] = {
+	name = L["Premier Dragonhide Waistband"],
+	quality = 3,
+	icon = "inv_belt_06",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272464] = {
+	name = L["Premier Kodohide Gauntlets"],
+	quality = 3,
+	icon = "inv_gauntlets_25",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272465] = {
+	name = L["Premier Shadowhide Armguards"],
+	quality = 3,
+	icon = "inv_bracer_07",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272467] = {
+	name = L["Premier Shadowhide Vices"],
+	quality = 3,
+	icon = "inv_gauntlets_15",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272468] = {
+	name = L["Premier Shadowhide Girdle"],
+	quality = 3,
+	icon = "inv_belt_06",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272469] = {
+	name = L["Premier Dragonhide Spaulders"],
+	quality = 3,
+	icon = "inv_shoulder_07",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272470] = {
+	name = L["Premier Dragonhide Trousers"],
+	quality = 3,
+	icon = "inv_pants_06",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272471] = {
+	name = L["Premier Dragonhide Helm"],
+	quality = 3,
+	icon = "inv_helmet_09",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272472] = {
+	name = L["Premier Dragonhide Breastplate"],
+	quality = 3,
+	icon = "inv_chest_leather_07",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272473] = {
+	name = L["Premier Shadowhide Hauberk"],
+	quality = 3,
+	icon = "inv_chest_leather_05",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272474] = {
+	name = L["Premier Shadowhide Headguard"],
+	quality = 3,
+	icon = "inv_helmet_09",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272475] = {
+	name = L["Premier Shadowhide Mantle"],
+	quality = 3,
+	icon = "inv_shoulder_14",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272476] = {
+	name = L["Premier Shadowhide Leggings"],
+	quality = 3,
+	icon = "inv_pants_08",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272477] = {
+	name = L["Premier Mortarplate Boots"],
+	quality = 3,
+	icon = "inv_boots_plate_09",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272478] = {
+	name = L["Premier Mortarplate Gloves"],
+	quality = 3,
+	icon = "inv_gauntlets_26",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272479] = {
+	name = L["Premier Mortarplate Armor"],
+	quality = 3,
+	icon = "inv_chest_plate16",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272480] = {
+	name = L["Premier Mortarplate Headguard"],
+	quality = 3,
+	icon = "inv_helmet_09",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272481] = {
+	name = L["Premier Mortarplate Legguards"],
+	quality = 3,
+	icon = "inv_pants_06",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272483] = {
+	name = L["Premier Chain Bracers"],
+	quality = 3,
+	icon = "inv_bracer_16",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272484] = {
+	name = L["Premier Mail Walkers"],
+	quality = 3,
+	icon = "inv_boots_07",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272485] = {
+	name = L["Premier Linked Grips"],
+	quality = 3,
+	icon = "inv_gauntlets_11",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272486] = {
+	name = L["Premier Mail Helm"],
+	quality = 3,
+	icon = "inv_helmet_09",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272487] = {
+	name = L["Premier Mail Chestpiece"],
+	quality = 3,
+	icon = "inv_chest_chain_16",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272488] = {
+	name = L["Premier Linked Leggings"],
+	quality = 3,
+	icon = "inv_pants_09",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272489] = {
+	name = L["Premier Linked Shoulders"],
+	quality = 3,
+	icon = "inv_shoulder_04",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272490] = {
+	name = L["Premier Chain Breastplate"],
+	quality = 3,
+	icon = "inv_chest_chain_04",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272491] = {
+	name = L["Premier Chain Headguard"],
+	quality = 3,
+	icon = "inv_helmet_03",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272492] = {
+	name = L["Premier Chain Leggings"],
+	quality = 3,
+	icon = "inv_pants_03",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272494] = {
+	name = L["Premier Chain Girdle"],
+	quality = 3,
+	icon = "inv_belt_14",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272495] = {
+	name = L["Premier Chain Gauntlets"],
+	quality = 3,
+	icon = "inv_gauntlets_17",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272496] = {
+	name = L["Premier Chain Boots"],
+	quality = 3,
+	icon = "inv_boots_05",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272497] = {
+	name = L["Premier Linked Wristguards"],
+	quality = 3,
+	icon = "inv_bracer_16",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272548] = {
+	name = L["Premier Felweave Robe"],
+	quality = 3,
+	icon = "inv_chest_leather_01",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272549] = {
+	name = L["Premier Felweave Shoulders"],
+	quality = 3,
+	icon = "inv_shoulder_01",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272550] = {
+	name = L["Premier Felweave Belt"],
+	quality = 3,
+	icon = "inv_belt_13",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272551] = {
+	name = L["Premier Felweave Bracers"],
+	quality = 3,
+	icon = "inv_bracer_07",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272552] = {
+	name = L["Premier Felweave Boots"],
+	quality = 3,
+	icon = "inv_boots_05",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272553] = {
+	name = L["Premier Felweave Gloves"],
+	quality = 3,
+	icon = "inv_gauntlets_19",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272562] = {
+	name = L["Premier Satin Cowl"],
+	quality = 3,
+	icon = "inv_helmet_17",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272563] = {
+	name = L["Premier Satin Trousers"],
+	quality = 3,
+	icon = "inv_pants_11",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272564] = {
+	name = L["Premier Satin Vestments"],
+	quality = 3,
+	icon = "inv_chest_leather_01",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272565] = {
+	name = L["Premier Satin Shoulderpads"],
+	quality = 3,
+	icon = "inv_shoulder_01",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272566] = {
+	name = L["Premier Satin Sash"],
+	quality = 3,
+	icon = "inv_belt_13",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272567] = {
+	name = L["Premier Satin Cuffs"],
+	quality = 3,
+	icon = "inv_bracer_07",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272568] = {
+	name = L["Premier Satin Boots"],
+	quality = 3,
+	icon = "inv_boots_05",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272569] = {
+	name = L["Premier Satin Gloves"],
+	quality = 3,
+	icon = "inv_gauntlets_17",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272579] = {
+	name = L["Premier Mortarplate Bracers"],
+	quality = 3,
+	icon = "inv_bracer_19",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272582] = {
+	name = L["Premier Dragonhide Armguards"],
+	quality = 3,
+	icon = "inv_bracer_03",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272606] = {
+	name = L["Premier Kodohide Treads"],
+	quality = 3,
+	icon = "inv_boots_08",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272608] = {
+	name = L["Premier Shadowhide Walkers"],
+	quality = 3,
+	icon = "inv_boots_05",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272609] = {
+	name = L["Premier Linked Greaves"],
+	quality = 3,
+	icon = "inv_boots_07",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272611] = {
+	name = L["Premier Silken Walkers"],
+	quality = 3,
+	icon = "inv_boots_05",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272614] = {
+	name = L["Premier Dragonhide Grips"],
+	quality = 3,
+	icon = "inv_gauntlets_25",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272617] = {
+	name = L["Premier Mail Vices"],
+	quality = 3,
+	icon = "inv_gauntlets_11",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272619] = {
+	name = L["Premier Silken Handwraps"],
+	quality = 3,
+	icon = "inv_gauntlets_17",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272625] = {
+	name = L["Premier Linked Hauberk"],
+	quality = 3,
+	icon = "inv_chest_chain_16",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272626] = {
+	name = L["Premier Kodohide Chestpiece"],
+	quality = 3,
+	icon = "inv_chest_leather_07",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272627] = {
+	name = L["Premier Kodohide Leggings"],
+	quality = 3,
+	icon = "inv_pants_06",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272630] = {
+	name = L["Premier Felweave Legguards"],
+	quality = 3,
+	icon = "inv_pants_06",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272634] = {
+	name = L["Premier Silken Tunic"],
+	quality = 3,
+	icon = "inv_chest_leather_01",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272636] = {
+	name = L["Premier Mail Legguards"],
+	quality = 3,
+	icon = "inv_pants_09",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272637] = {
+	name = L["Premier Mortarplate Shoulders"],
+	quality = 3,
+	icon = "inv_shoulder_11",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272640] = {
+	name = L["Premier Chain Shoulders"],
+	quality = 3,
+	icon = "inv_shoulder_01",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272641] = {
+	name = L["Premier Kodohide Headguard"],
+	quality = 3,
+	icon = "inv_helmet_09",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272642] = {
+	name = L["Premier Kodohide Shoulders"],
+	quality = 3,
+	icon = "inv_shoulder_07",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272643] = {
+	name = L["Premier Felweave Cowl"],
+	quality = 3,
+	icon = "inv_helmet_08",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272647] = {
+	name = L["Premier Linked Headguard"],
+	quality = 3,
+	icon = "inv_helmet_09",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272648] = {
+	name = L["Premier Mail Pauldrons"],
+	quality = 3,
+	icon = "inv_shoulder_04",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272649] = {
+	name = L["Premier Silken Hood"],
+	quality = 3,
+	icon = "inv_helmet_17",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272650] = {
+	name = L["Premier Silken Mantle"],
+	quality = 3,
+	icon = "inv_shoulder_01",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272663] = {
+	name = L["Premier Silken Legguards"],
+	quality = 3,
+	icon = "inv_pants_11",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[272680] = {
+	name = L["Premier Magus Mantle"],
+	quality = 3,
+	icon = "inv_shoulder_02",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[273324] = {
+	name = L["Premier Mortarplate Girdle"],
+	quality = 3,
+	icon = "inv_belt_09",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[273352] = {
+	name = L["Premier Linked Girdle"],
+	quality = 3,
+	icon = "inv_belt_14",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[273353] = {
+	name = L["Premier Mail Wristguards"],
+	quality = 3,
+	icon = "inv_bracer_16",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[273355] = {
+	name = L["Premier Ringmail Walkers"],
+	quality = 3,
+	icon = "inv_boots_07",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[273356] = {
+	name = L["Premier Ringmail Helm"],
+	quality = 3,
+	icon = "inv_helmet_09",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[273357] = {
+	name = L["Premier Ringmail Chestpiece"],
+	quality = 3,
+	icon = "inv_chest_chain_16",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[273358] = {
+	name = L["Premier Ringmail Vices"],
+	quality = 3,
+	icon = "inv_gauntlets_11",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[273359] = {
+	name = L["Premier Ringmail Legguards"],
+	quality = 3,
+	icon = "inv_pants_09",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[273360] = {
+	name = L["Premier Ringmail Pauldrons"],
+	quality = 3,
+	icon = "inv_shoulder_04",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[273361] = {
+	name = L["Premier Ringmail Wristguards"],
+	quality = 3,
+	icon = "inv_bracer_16",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[273362] = {
+	name = L["Premier Ringmail Girdle"],
+	quality = 3,
+	icon = "inv_belt_14",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[273367] = {
+	name = L["Premier Kodohide Waistband"],
+	quality = 3,
+	icon = "inv_belt_06",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[273372] = {
+	name = L["Premier Mail Girdle"],
+	quality = 3,
+	icon = "inv_belt_14",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[273381] = {
+	name = L["Premier Wyrmhide Armguards"],
+	quality = 3,
+	icon = "inv_bracer_03",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[273382] = {
+	name = L["Premier Wyrmhide Gauntlets"],
+	quality = 3,
+	icon = "inv_gauntlets_25",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[273383] = {
+	name = L["Premier Wyrmhide Treads"],
+	quality = 3,
+	icon = "inv_boots_08",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[273384] = {
+	name = L["Premier Wyrmhide Chestpiece"],
+	quality = 3,
+	icon = "inv_chest_leather_07",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[273385] = {
+	name = L["Premier Wyrmhide Leggings"],
+	quality = 3,
+	icon = "inv_pants_06",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[273386] = {
+	name = L["Premier Wyrmhide Headguard"],
+	quality = 3,
+	icon = "inv_helmet_09",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[273387] = {
+	name = L["Premier Wyrmhide Shoulders"],
+	quality = 3,
+	icon = "inv_shoulder_07",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[273388] = {
+	name = L["Premier Wyrmhide Waistband"],
+	quality = 3,
+	icon = "inv_belt_06",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[273450] = {
+	name = L["Premier Silken Cuffs"],
+	quality = 3,
+	icon = "inv_bracer_09",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[274226] = {
+	name = L["Premier Scaled Sabatons"],
+	quality = 3,
+	icon = "inv_boots_plate_03",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[274227] = {
+	name = L["Premier Scaled Gauntlets"],
+	quality = 3,
+	icon = "inv_gauntlets_29",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[274228] = {
+	name = L["Premier Scaled Cinch"],
+	quality = 3,
+	icon = "inv_belt_27",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[274229] = {
+	name = L["Premier Scaled Armsplints"],
+	quality = 3,
+	icon = "inv_bracer_18",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[274230] = {
+	name = L["Premier Scaled Breastplate"],
+	quality = 3,
+	icon = "inv_chest_plate03",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[274231] = {
+	name = L["Premier Scaled Headguard"],
+	quality = 3,
+	icon = "inv_helmet_05",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[274232] = {
+	name = L["Premier Scaled Leggings"],
+	quality = 3,
+	icon = "inv_pants_06",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[274233] = {
+	name = L["Premier Scaled Shoulders"],
+	quality = 3,
+	icon = "inv_shoulder_28",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[274244] = {
+	name = L["Premier Lamellar Breastplate"],
+	quality = 3,
+	icon = "inv_chest_plate03",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[274245] = {
+	name = L["Premier Lamellar Leggings"],
+	quality = 3,
+	icon = "inv_pants_06",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[274246] = {
+	name = L["Premier Lamellar Headguard"],
+	quality = 3,
+	icon = "inv_helmet_05",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[274247] = {
+	name = L["Premier Lamellar Shoulders"],
+	quality = 3,
+	icon = "inv_shoulder_28",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[274256] = {
+	name = L["Premier Lamellar Gauntlets"],
+	quality = 3,
+	icon = "inv_gauntlets_29",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[274257] = {
+	name = L["Premier Lamellar Armsplints"],
+	quality = 3,
+	icon = "inv_bracer_18",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[274258] = {
+	name = L["Premier Lamellar Sabatons"],
+	quality = 3,
+	icon = "inv_boots_plate_03",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[274259] = {
+	name = L["Premier Lamellar Cinch"],
+	quality = 3,
+	icon = "inv_belt_27",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[275437] = {
+	name = L["Premier Silken Sash"],
+	quality = 3,
+	icon = "inv_belt_22",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 55,
+}
+t[18245] = {
+	name = L["Horn of the Black War Wolf"],
+	quality = 4,
+	icon = "ability_mount_blackdirewolf",
+	buyPrice = 1000000,
+	sellPrice = 0,
+	reqLevel = 40,
+}
+t[18246] = {
+	name = L["Whistle of the Black War Raptor"],
+	quality = 4,
+	icon = "ability_mount_raptor",
+	buyPrice = 1000000,
+	sellPrice = 0,
+	reqLevel = 40,
+}
+t[18247] = {
+	name = L["Black War Kodo"],
+	quality = 4,
+	icon = "ability_mount_kodo_03",
+	buyPrice = 1000000,
+	sellPrice = 0,
+	reqLevel = 40,
+}
+t[18248] = {
+	name = L["Red Skeletal Warhorse"],
+	quality = 4,
+	icon = "ability_mount_undeadhorse",
+	buyPrice = 1000000,
+	sellPrice = 0,
+	reqLevel = 40,
+}
+t[16345] = {
+	name = L["High Warlord's Blade"],
+	quality = 4,
+	icon = "inv_sword_11",
+	buyPrice = 247416,
+	sellPrice = 49483,
+	reqLevel = 60,
+}
+t[18826] = {
+	name = L["High Warlord's Shield Wall"],
+	quality = 4,
+	icon = "inv_shield_19",
+	buyPrice = 159587,
+	sellPrice = 31917,
+	reqLevel = 60,
+}
+t[18828] = {
+	name = L["High Warlord's Cleaver"],
+	quality = 4,
+	icon = "inv_axe_02",
+	buyPrice = 251127,
+	sellPrice = 50225,
+	reqLevel = 60,
+}
+t[18831] = {
+	name = L["High Warlord's Battle Axe"],
+	quality = 4,
+	icon = "inv_axe_21",
+	buyPrice = 287244,
+	sellPrice = 57448,
+	reqLevel = 60,
+}
+t[18835] = {
+	name = L["High Warlord's Recurve"],
+	quality = 4,
+	icon = "inv_weapon_bow_08",
+	buyPrice = 174986,
+	sellPrice = 34997,
+	reqLevel = 60,
+}
+t[18837] = {
+	name = L["High Warlord's Crossbow"],
+	quality = 4,
+	icon = "inv_weapon_crossbow_10",
+	buyPrice = 176297,
+	sellPrice = 35259,
+	reqLevel = 60,
+}
+t[18840] = {
+	name = L["High Warlord's Razor"],
+	quality = 4,
+	icon = "inv_weapon_shortblade_13",
+	buyPrice = 244064,
+	sellPrice = 48812,
+	reqLevel = 60,
+}
+t[18844] = {
+	name = L["High Warlord's Right Claw"],
+	quality = 4,
+	icon = "inv_misc_monsterclaw_03",
+	buyPrice = 247584,
+	sellPrice = 49516,
+	reqLevel = 60,
+}
+t[18848] = {
+	name = L["High Warlord's Left Claw"],
+	quality = 4,
+	icon = "inv_misc_monsterclaw_04",
+	buyPrice = 251079,
+	sellPrice = 50215,
+	reqLevel = 60,
+}
+t[18860] = {
+	name = L["High Warlord's Street Sweeper"],
+	quality = 4,
+	icon = "inv_weapon_rifle_06",
+	buyPrice = 183012,
+	sellPrice = 36602,
+	reqLevel = 60,
+}
+t[18866] = {
+	name = L["High Warlord's Bludgeon"],
+	quality = 4,
+	icon = "inv_hammer_20",
+	buyPrice = 249308,
+	sellPrice = 49861,
+	reqLevel = 60,
+}
+t[18868] = {
+	name = L["High Warlord's Pulverizer"],
+	quality = 4,
+	icon = "inv_hammer_10",
+	buyPrice = 313819,
+	sellPrice = 62763,
+	reqLevel = 60,
+}
+t[18871] = {
+	name = L["High Warlord's Pig Sticker"],
+	quality = 4,
+	icon = "inv_spear_01",
+	buyPrice = 295085,
+	sellPrice = 59017,
+	reqLevel = 60,
+}
+t[18874] = {
+	name = L["High Warlord's War Staff"],
+	quality = 4,
+	icon = "inv_misc_bone_elfskull_01",
+	buyPrice = 298407,
+	sellPrice = 59681,
+	reqLevel = 60,
+}
+t[18877] = {
+	name = L["High Warlord's Greatsword"],
+	quality = 4,
+	icon = "inv_sword_48",
+	buyPrice = 301699,
+	sellPrice = 60339,
+	reqLevel = 60,
+}
+t[23464] = {
+	name = L["High Warlord's Battle Mace"],
+	quality = 4,
+	icon = "inv_hammer_02",
+	buyPrice = 228358,
+	sellPrice = 45671,
+	reqLevel = 60,
+}
+t[23465] = {
+	name = L["High Warlord's Destroyer"],
+	quality = 4,
+	icon = "inv_mace_09",
+	buyPrice = 285448,
+	sellPrice = 57089,
+	reqLevel = 60,
+}
+t[23466] = {
+	name = L["High Warlord's Spellblade"],
+	quality = 4,
+	icon = "inv_weapon_shortblade_26",
+	buyPrice = 228358,
+	sellPrice = 45671,
+	reqLevel = 60,
+}
+t[23467] = {
+	name = L["High Warlord's Quickblade"],
+	quality = 4,
+	icon = "inv_sword_05",
+	buyPrice = 228358,
+	sellPrice = 45671,
+	reqLevel = 60,
+}
+t[23468] = {
+	name = L["High Warlord's Tome of Destruction"],
+	quality = 4,
+	icon = "inv_misc_book_15",
+	buyPrice = 301810,
+	sellPrice = 75452,
+	reqLevel = 60,
+}
+t[23469] = {
+	name = L["High Warlord's Tome of Mending"],
+	quality = 4,
+	icon = "inv_misc_book_14",
+	buyPrice = 301810,
+	sellPrice = 75452,
+	reqLevel = 60,
+}
+t[234542] = {
+	name = L["High Warlord's Greatsword"],
+	quality = 4,
+	icon = "inv_sword_48",
+	buyPrice = 1080149,
+	sellPrice = 216030,
+	reqLevel = 60,
+}
+t[234543] = {
+	name = L["High Warlord's Battle Axe"],
+	quality = 4,
+	icon = "inv_axe_21",
+	buyPrice = 1080149,
+	sellPrice = 216030,
+	reqLevel = 60,
+}
+t[234545] = {
+	name = L["High Warlord's Pulverizer"],
+	quality = 4,
+	icon = "inv_hammer_10",
+	buyPrice = 1080149,
+	sellPrice = 216030,
+	reqLevel = 60,
+}
+t[234546] = {
+	name = L["High Warlord's Destroyer"],
+	quality = 4,
+	icon = "inv_mace_09",
+	buyPrice = 1080150,
+	sellPrice = 216030,
+	reqLevel = 60,
+}
+t[234547] = {
+	name = L["High Warlord's Pig Sticker"],
+	quality = 4,
+	icon = "inv_spear_01",
+	buyPrice = 1080150,
+	sellPrice = 216030,
+	reqLevel = 60,
+}
+t[234548] = {
+	name = L["High Warlord's Pig Poker"],
+	quality = 4,
+	icon = "inv_spear_01",
+	buyPrice = 1080150,
+	sellPrice = 216030,
+	reqLevel = 60,
+}
+t[234549] = {
+	name = L["High Warlord's War Staff"],
+	quality = 4,
+	icon = "inv_misc_bone_elfskull_01",
+	buyPrice = 1080150,
+	sellPrice = 216030,
+	reqLevel = 60,
+}
+t[234550] = {
+	name = L["High Warlord's Spellblade"],
+	quality = 4,
+	icon = "inv_weapon_shortblade_26",
+	buyPrice = 864119,
+	sellPrice = 172824,
+	reqLevel = 60,
+}
+t[234551] = {
+	name = L["High Warlord's Battle Mace"],
+	quality = 4,
+	icon = "inv_hammer_02",
+	buyPrice = 864119,
+	sellPrice = 172824,
+	reqLevel = 60,
+}
+t[234552] = {
+	name = L["High Warlord's Blade"],
+	quality = 4,
+	icon = "inv_sword_11",
+	buyPrice = 864119,
+	sellPrice = 172824,
+	reqLevel = 60,
+}
+t[234553] = {
+	name = L["High Warlord's Quickblade"],
+	quality = 4,
+	icon = "inv_sword_05",
+	buyPrice = 864119,
+	sellPrice = 172824,
+	reqLevel = 60,
+}
+t[234554] = {
+	name = L["High Warlord's Cleaver"],
+	quality = 4,
+	icon = "inv_axe_02",
+	buyPrice = 864119,
+	sellPrice = 172824,
+	reqLevel = 60,
+}
+t[234555] = {
+	name = L["High Warlord's Bludgeon"],
+	quality = 4,
+	icon = "inv_hammer_20",
+	buyPrice = 864119,
+	sellPrice = 172824,
+	reqLevel = 60,
+}
+t[234556] = {
+	name = L["High Warlord's Razor"],
+	quality = 4,
+	icon = "inv_weapon_shortblade_13",
+	buyPrice = 864119,
+	sellPrice = 172824,
+	reqLevel = 60,
+}
+t[234557] = {
+	name = L["High Warlord's Right Claw"],
+	quality = 4,
+	icon = "inv_misc_monsterclaw_03",
+	buyPrice = 864119,
+	sellPrice = 172824,
+	reqLevel = 60,
+}
+t[234558] = {
+	name = L["High Warlord's Left Claw"],
+	quality = 4,
+	icon = "inv_misc_monsterclaw_04",
+	buyPrice = 864119,
+	sellPrice = 172824,
+	reqLevel = 60,
+}
+t[234559] = {
+	name = L["High Warlord's Recurve"],
+	quality = 4,
+	icon = "inv_weapon_bow_08",
+	buyPrice = 648090,
+	sellPrice = 129618,
+	reqLevel = 60,
+}
+t[234560] = {
+	name = L["High Warlord's Crossbow"],
+	quality = 4,
+	icon = "inv_weapon_crossbow_10",
+	buyPrice = 648090,
+	sellPrice = 129618,
+	reqLevel = 60,
+}
+t[234561] = {
+	name = L["High Warlord's Street Sweeper"],
+	quality = 4,
+	icon = "inv_weapon_rifle_06",
+	buyPrice = 648090,
+	sellPrice = 129618,
+	reqLevel = 60,
+}
+t[234562] = {
+	name = L["High Warlord's Shield Wall"],
+	quality = 4,
+	icon = "inv_shield_19",
+	buyPrice = 553036,
+	sellPrice = 110607,
+	reqLevel = 60,
+}
+t[234563] = {
+	name = L["High Warlord's Tome of Destruction"],
+	quality = 4,
+	icon = "inv_misc_book_15",
+	buyPrice = 351948,
+	sellPrice = 70390,
+	reqLevel = 60,
+}
+t[234564] = {
+	name = L["High Warlord's Tome of Mending"],
+	quality = 4,
+	icon = "inv_misc_book_14",
+	buyPrice = 351948,
+	sellPrice = 70390,
+	reqLevel = 60,
+}
+t[235474] = {
+	name = L["High Warlord's Barricade"],
+	quality = 4,
+	icon = "inv_shield_19",
+	buyPrice = 553036,
+	sellPrice = 110607,
+	reqLevel = 60,
+}
+t[235476] = {
+	name = L["High Warlord's Hacker"],
+	quality = 4,
+	icon = "inv_axe_02",
+	buyPrice = 864119,
+	sellPrice = 172824,
+	reqLevel = 60,
+}
+t[235477] = {
+	name = L["High Warlord's Bonecracker"],
+	quality = 4,
+	icon = "inv_hammer_20",
+	buyPrice = 864119,
+	sellPrice = 172824,
+	reqLevel = 60,
+}
+t[235478] = {
+	name = L["High Warlord's Shiv"],
+	quality = 4,
+	icon = "inv_weapon_shortblade_13",
+	buyPrice = 864119,
+	sellPrice = 172824,
+	reqLevel = 60,
+}
+t[272452] = {
+	name = L["Premier High Warlord's Blade"],
+	quality = 4,
+	icon = "inv_sword_11",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 60,
+}
+t[272591] = {
+	name = L["Premier High Warlord's Shield Wall"],
+	quality = 4,
+	icon = "inv_shield_19",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 60,
+}
+t[272592] = {
+	name = L["Premier High Warlord's Cleaver"],
+	quality = 4,
+	icon = "inv_axe_02",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 60,
+}
+t[272593] = {
+	name = L["Premier High Warlord's Battle Axe"],
+	quality = 4,
+	icon = "inv_axe_21",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 60,
+}
+t[272594] = {
+	name = L["Premier High Warlord's Recurve"],
+	quality = 4,
+	icon = "inv_weapon_bow_08",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 60,
+}
+t[272595] = {
+	name = L["Premier High Warlord's Crossbow"],
+	quality = 4,
+	icon = "inv_weapon_crossbow_10",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 60,
+}
+t[272596] = {
+	name = L["Premier High Warlord's Razor"],
+	quality = 4,
+	icon = "inv_weapon_shortblade_13",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 60,
+}
+t[272597] = {
+	name = L["Premier High Warlord's Right Claw"],
+	quality = 4,
+	icon = "inv_misc_monsterclaw_03",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 60,
+}
+t[272598] = {
+	name = L["Premier High Warlord's Left Claw"],
+	quality = 4,
+	icon = "inv_misc_monsterclaw_04",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 60,
+}
+t[272599] = {
+	name = L["Premier High Warlord's Street Sweeper"],
+	quality = 4,
+	icon = "inv_weapon_rifle_06",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 60,
+}
+t[272600] = {
+	name = L["Premier High Warlord's Bludgeon"],
+	quality = 4,
+	icon = "inv_hammer_20",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 60,
+}
+t[272601] = {
+	name = L["Premier High Warlord's Pulverizer"],
+	quality = 4,
+	icon = "inv_hammer_10",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 60,
+}
+t[272602] = {
+	name = L["Premier High Warlord's Pig Sticker"],
+	quality = 4,
+	icon = "inv_spear_01",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 60,
+}
+t[272603] = {
+	name = L["Premier High Warlord's War Staff"],
+	quality = 4,
+	icon = "inv_misc_bone_elfskull_01",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 60,
+}
+t[272604] = {
+	name = L["Premier High Warlord's Greatsword"],
+	quality = 4,
+	icon = "inv_sword_48",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 60,
+}
+t[272681] = {
+	name = L["Premier High Warlord's Battle Mace"],
+	quality = 4,
+	icon = "inv_hammer_02",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 60,
+}
+t[272682] = {
+	name = L["Premier High Warlord's Destroyer"],
+	quality = 4,
+	icon = "inv_mace_09",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 60,
+}
+t[272683] = {
+	name = L["Premier High Warlord's Spellblade"],
+	quality = 4,
+	icon = "inv_weapon_shortblade_26",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 60,
+}
+t[272684] = {
+	name = L["Premier High Warlord's Quickblade"],
+	quality = 4,
+	icon = "inv_sword_05",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 60,
+}
+t[272685] = {
+	name = L["Premier High Warlord's Tome of Destruction"],
+	quality = 4,
+	icon = "inv_misc_book_15",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 60,
+}
+t[272686] = {
+	name = L["Premier High Warlord's Tome of Mending"],
+	quality = 4,
+	icon = "inv_misc_book_14",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 60,
+}
+t[278469] = {
+	name = L["Premier High Warlord's Barricade"],
+	quality = 4,
+	icon = "inv_shield_19",
+	buyPrice = 0,
+	sellPrice = 0,
+	reqLevel = 60,
+}
 t[273085] = {
 	name = L["Blueprint: Fermenter"],
 	profession = L["Alchemy"],
@@ -28299,12 +33131,6 @@ t[3870] = {
 	teaches = L["Green Iron Shoulders"],
 	learnedAt = 135,
 }
-t[276928] = {
-	name = L["Plans: Cloudy Skyforged Chainmail"],
-	profession = L["Blacksmithing"],
-	teaches = L["Cloudy Skyforged Chainmail"],
-	learnedAt = 60,
-}
 t[18592] = {
 	name = L["Plans: Sulfuron Hammer"],
 	profession = L["Blacksmithing"],
@@ -28515,12 +33341,6 @@ t[19212] = {
 	teaches = L["Nightfall"],
 	learnedAt = 300,
 }
-t[276955] = {
-	name = L["Plans: Azure Skyforged Chain"],
-	profession = L["Blacksmithing"],
-	teaches = L["Azure Skyforged Chain"],
-	learnedAt = 50,
-}
 t[22388] = {
 	name = L["Plans: Titanic Leggings"],
 	profession = L["Blacksmithing"],
@@ -28544,12 +33364,6 @@ t[251399] = {
 	profession = L["Blacksmithing"],
 	teaches = L["Sentinel's Boots"],
 	learnedAt = 200,
-}
-t[276952] = {
-	name = L["Plans: Azure Skyforged Chainmail"],
-	profession = L["Blacksmithing"],
-	teaches = L["Azure Skyforged Chainmail"],
-	learnedAt = 60,
 }
 t[251389] = {
 	name = L["Plans: Hard Gold Coif"],
@@ -28628,12 +33442,6 @@ t[3875] = {
 	profession = L["Blacksmithing"],
 	teaches = L["Golden Scale Boots"],
 	learnedAt = 175,
-}
-t[276929] = {
-	name = L["Plans: Cloudy Skyforged Wristguards"],
-	profession = L["Blacksmithing"],
-	teaches = L["Cloudy Skyforged Wristguards"],
-	learnedAt = 50,
 }
 t[279310] = {
 	name = L["Plans: Greenhammer"],
@@ -28797,18 +33605,6 @@ t[12839] = {
 	teaches = L["Heartseeker"],
 	learnedAt = 300,
 }
-t[276932] = {
-	name = L["Plans: Cloudy Skyforged Legguards"],
-	profession = L["Blacksmithing"],
-	teaches = L["Cloudy Skyforged Legguards"],
-	learnedAt = 60,
-}
-t[276953] = {
-	name = L["Plans: Azure Skyforged Wristguards"],
-	profession = L["Blacksmithing"],
-	teaches = L["Azure Skyforged Wristguards"],
-	learnedAt = 50,
-}
 t[251438] = {
 	name = L["Plans: Blessed Plate Pauldrons"],
 	profession = L["Blacksmithing"],
@@ -28869,23 +33665,11 @@ t[8028] = {
 	teaches = L["Runed Mithril Hammer"],
 	learnedAt = 220,
 }
-t[276930] = {
-	name = L["Plans: Cloudy Skyforged Gauntlets"],
-	profession = L["Blacksmithing"],
-	teaches = L["Cloudy Skyforged Gauntlets"],
-	learnedAt = 55,
-}
 t[251463] = {
 	name = L["Plans: Mithril Stiletto"],
 	profession = L["Blacksmithing"],
 	teaches = L["Mithril Stiletto"],
 	learnedAt = 210,
-}
-t[276931] = {
-	name = L["Plans: Cloudy Skyforged Chain"],
-	profession = L["Blacksmithing"],
-	teaches = L["Cloudy Skyforged Chain"],
-	learnedAt = 50,
 }
 t[251444] = {
 	name = L["Plans: Blessed Plate Belt"],
@@ -28977,18 +33761,6 @@ t[251403] = {
 	teaches = L["Officer's Gloves"],
 	learnedAt = 250,
 }
-t[276956] = {
-	name = L["Plans: Azure Skyforged Legguards"],
-	profession = L["Blacksmithing"],
-	teaches = L["Azure Skyforged Legguards"],
-	learnedAt = 60,
-}
-t[276957] = {
-	name = L["Plans: Azure Skyforged Greaves"],
-	profession = L["Blacksmithing"],
-	teaches = L["Azure Skyforged Greaves"],
-	learnedAt = 55,
-}
 t[19210] = {
 	name = L["Plans: Ebon Hand"],
 	profession = L["Blacksmithing"],
@@ -29024,12 +33796,6 @@ t[251445] = {
 	profession = L["Blacksmithing"],
 	teaches = L["Blessed Plate Helm"],
 	learnedAt = 275,
-}
-t[276933] = {
-	name = L["Plans: Cloudy Skyforged Greaves"],
-	profession = L["Blacksmithing"],
-	teaches = L["Cloudy Skyforged Greaves"],
-	learnedAt = 55,
 }
 t[251404] = {
 	name = L["Plans: Sentinel's Gloves"],
@@ -29084,12 +33850,6 @@ t[12688] = {
 	profession = L["Blacksmithing"],
 	teaches = L["Imperial Plate Belt"],
 	learnedAt = 240,
-}
-t[276954] = {
-	name = L["Plans: Azure Skyforged Gauntlets"],
-	profession = L["Blacksmithing"],
-	teaches = L["Azure Skyforged Gauntlets"],
-	learnedAt = 55,
 }
 t[17051] = {
 	name = L["Plans: Dark Iron Bracers"],
@@ -31431,12 +36191,6 @@ t[252897] = {
 	teaches = L["Skycaller's Mail Boots"],
 	learnedAt = 200,
 }
-t[276934] = {
-	name = L["Pattern: Cloudy Gustwoven Harness"],
-	profession = L["Leatherworking"],
-	teaches = L["Cloudy Gustwoven Harness"],
-	learnedAt = 60,
-}
 t[8388] = {
 	name = L["Pattern: Nightscape Cloak"],
 	profession = L["Leatherworking"],
@@ -31485,12 +36239,6 @@ t[4294] = {
 	teaches = L["Hillman's Belt"],
 	learnedAt = 95,
 }
-t[276961] = {
-	name = L["Pattern: Azure Gustwoven Belt"],
-	profession = L["Leatherworking"],
-	teaches = L["Azure Gustwoven Belt"],
-	learnedAt = 50,
-}
 t[8395] = {
 	name = L["Pattern: Tough Scorpid Breastplate"],
 	profession = L["Leatherworking"],
@@ -31521,12 +36269,6 @@ t[252890] = {
 	teaches = L["Blue Suede Hat"],
 	learnedAt = 280,
 }
-t[276940] = {
-	name = L["Pattern: Cloudy Windraveled Jerkin"],
-	profession = L["Leatherworking"],
-	teaches = L["Cloudy Windraveled Jerkin"],
-	learnedAt = 60,
-}
 t[252846] = {
 	name = L["Pattern: Skycaller's Leather Shoes"],
 	profession = L["Leatherworking"],
@@ -31544,18 +36286,6 @@ t[252859] = {
 	profession = L["Leatherworking"],
 	teaches = L["Blue Suede Shoes"],
 	learnedAt = 235,
-}
-t[276958] = {
-	name = L["Pattern: Azure Gustwoven Harness"],
-	profession = L["Leatherworking"],
-	teaches = L["Azure Gustwoven Harness"],
-	learnedAt = 60,
-}
-t[276964] = {
-	name = L["Pattern: Azure Windraveled Jerkin"],
-	profession = L["Leatherworking"],
-	teaches = L["Azure Windraveled Jerkin"],
-	learnedAt = 60,
 }
 t[276988] = {
 	name = L["Pattern: Azure Windraveled Cover"],
@@ -31575,12 +36305,6 @@ t[252847] = {
 	teaches = L["Mender's Leather Shoes"],
 	learnedAt = 200,
 }
-t[276962] = {
-	name = L["Pattern: Azure Gustwoven Trousers"],
-	profession = L["Leatherworking"],
-	teaches = L["Azure Gustwoven Trousers"],
-	learnedAt = 60,
-}
 t[15759] = {
 	name = L["Pattern: Black Dragonscale Breastplate"],
 	profession = L["Leatherworking"],
@@ -31598,12 +36322,6 @@ t[15753] = {
 	profession = L["Leatherworking"],
 	teaches = L["Stormshroud Armor"],
 	learnedAt = 260,
-}
-t[276963] = {
-	name = L["Pattern: Azure Gustwoven Boots"],
-	profession = L["Leatherworking"],
-	teaches = L["Azure Gustwoven Boots"],
-	learnedAt = 55,
 }
 t[252920] = {
 	name = L["Pattern: Skirmisher's Mail Gauntlets"],
@@ -31629,12 +36347,6 @@ t[4300] = {
 	teaches = L["Guardian Leather Bracers"],
 	learnedAt = 170,
 }
-t[276959] = {
-	name = L["Pattern: Azure Gustwoven Bracers"],
-	profession = L["Leatherworking"],
-	teaches = L["Azure Gustwoven Bracers"],
-	learnedAt = 50,
-}
 t[252940] = {
 	name = L["Pattern: Pristine Scorpid Leggings"],
 	profession = L["Leatherworking"],
@@ -31658,12 +36370,6 @@ t[15741] = {
 	profession = L["Leatherworking"],
 	teaches = L["Stormshroud Pants"],
 	learnedAt = 250,
-}
-t[276943] = {
-	name = L["Pattern: Cloudy Windraveled Strap"],
-	profession = L["Leatherworking"],
-	teaches = L["Cloudy Windraveled Strap"],
-	learnedAt = 50,
 }
 t[252868] = {
 	name = L["Pattern: Skulker's Leather Gauntlets"],
@@ -31695,12 +36401,6 @@ t[15781] = {
 	teaches = L["Black Dragonscale Leggings"],
 	learnedAt = 290,
 }
-t[276939] = {
-	name = L["Pattern: Cloudy Gustwoven Boots"],
-	profession = L["Leatherworking"],
-	teaches = L["Cloudy Gustwoven Boots"],
-	learnedAt = 55,
-}
 t[252918] = {
 	name = L["Pattern: Stalker's Mail Gauntlets"],
 	profession = L["Leatherworking"],
@@ -31731,24 +36431,6 @@ t[4299] = {
 	teaches = L["Guardian Armor"],
 	learnedAt = 150,
 }
-t[276935] = {
-	name = L["Pattern: Cloudy Gustwoven Bracers"],
-	profession = L["Leatherworking"],
-	teaches = L["Cloudy Gustwoven Bracers"],
-	learnedAt = 50,
-}
-t[276941] = {
-	name = L["Pattern: Cloudy Windraveled Armguards"],
-	profession = L["Leatherworking"],
-	teaches = L["Cloudy Windraveled Armguards"],
-	learnedAt = 50,
-}
-t[276966] = {
-	name = L["Pattern: Azure Windraveled Mitts"],
-	profession = L["Leatherworking"],
-	teaches = L["Azure Windraveled Mitts"],
-	learnedAt = 55,
-}
 t[276989] = {
 	name = L["Pattern: Azure Windraveled Drapes"],
 	profession = L["Leatherworking"],
@@ -31760,12 +36442,6 @@ t[15760] = {
 	profession = L["Leatherworking"],
 	teaches = L["Ironfeather Breastplate"],
 	learnedAt = 265,
-}
-t[276938] = {
-	name = L["Pattern: Cloudy Gustwoven Trousers"],
-	profession = L["Leatherworking"],
-	teaches = L["Cloudy Gustwoven Trousers"],
-	learnedAt = 60,
 }
 t[15733] = {
 	name = L["Pattern: Green Dragonscale Leggings"],
@@ -31785,29 +36461,11 @@ t[8397] = {
 	teaches = L["Tough Scorpid Bracers"],
 	learnedAt = 195,
 }
-t[276965] = {
-	name = L["Pattern: Azure Windraveled Armguards"],
-	profession = L["Leatherworking"],
-	teaches = L["Azure Windraveled Armguards"],
-	learnedAt = 50,
-}
-t[276937] = {
-	name = L["Pattern: Cloudy Gustwoven Belt"],
-	profession = L["Leatherworking"],
-	teaches = L["Cloudy Gustwoven Belt"],
-	learnedAt = 50,
-}
 t[8401] = {
 	name = L["Pattern: Tough Scorpid Leggings"],
 	profession = L["Leatherworking"],
 	teaches = L["Tough Scorpid Leggings"],
 	learnedAt = 220,
-}
-t[276936] = {
-	name = L["Pattern: Cloudy Gustwoven Gloves"],
-	profession = L["Leatherworking"],
-	teaches = L["Cloudy Gustwoven Gloves"],
-	learnedAt = 55,
 }
 t[252858] = {
 	name = L["Pattern: Tooled Leather Belt"],
@@ -31845,18 +36503,6 @@ t[15728] = {
 	teaches = L["Wicked Leather Bracers"],
 	learnedAt = 240,
 }
-t[276944] = {
-	name = L["Pattern: Cloudy Windraveled Pants"],
-	profession = L["Leatherworking"],
-	teaches = L["Cloudy Windraveled Pants"],
-	learnedAt = 60,
-}
-t[276967] = {
-	name = L["Pattern: Azure Windraveled Strap"],
-	profession = L["Leatherworking"],
-	teaches = L["Azure Windraveled Strap"],
-	learnedAt = 50,
-}
 t[252889] = {
 	name = L["Pattern: Tooled Leather Pants"],
 	profession = L["Leatherworking"],
@@ -31868,18 +36514,6 @@ t[252867] = {
 	profession = L["Leatherworking"],
 	teaches = L["Prowler's Leather Gauntlets"],
 	learnedAt = 250,
-}
-t[276960] = {
-	name = L["Pattern: Azure Gustwoven Gloves"],
-	profession = L["Leatherworking"],
-	teaches = L["Azure Gustwoven Gloves"],
-	learnedAt = 55,
-}
-t[276968] = {
-	name = L["Pattern: Azure Windraveled Pants"],
-	profession = L["Leatherworking"],
-	teaches = L["Azure Windraveled Pants"],
-	learnedAt = 60,
 }
 t[252871] = {
 	name = L["Pattern: Mender's Leather Gauntlets"],
@@ -31910,18 +36544,6 @@ t[8400] = {
 	profession = L["Leatherworking"],
 	teaches = L["Tough Scorpid Shoulders"],
 	learnedAt = 215,
-}
-t[276942] = {
-	name = L["Pattern: Cloudy Windraveled Mitts"],
-	profession = L["Leatherworking"],
-	teaches = L["Cloudy Windraveled Mitts"],
-	learnedAt = 55,
-}
-t[276969] = {
-	name = L["Pattern: Azure Windraveled Footwraps"],
-	profession = L["Leatherworking"],
-	teaches = L["Azure Windraveled Footwraps"],
-	learnedAt = 55,
 }
 t[18517] = {
 	name = L["Pattern: Chromatic Cloak"],
@@ -31988,12 +36610,6 @@ t[252919] = {
 	profession = L["Leatherworking"],
 	teaches = L["Skycaller's Mail Gauntlets"],
 	learnedAt = 250,
-}
-t[276945] = {
-	name = L["Pattern: Cloudy Windraveled Footwraps"],
-	profession = L["Leatherworking"],
-	teaches = L["Cloudy Windraveled Footwraps"],
-	learnedAt = 55,
 }
 t[17023] = {
 	name = L["Pattern: Molten Helm"],
@@ -32715,12 +37331,6 @@ t[6271] = {
 	teaches = L["Red Linen Vest"],
 	learnedAt = 35,
 }
-t[276970] = {
-	name = L["Pattern: Azure Stormsewn Vest"],
-	profession = L["Tailoring"],
-	teaches = L["Azure Stormsewn Vest"],
-	learnedAt = 60,
-}
 t[7090] = {
 	name = L["Pattern: Green Silk Armor"],
 	profession = L["Tailoring"],
@@ -32805,12 +37415,6 @@ t[253942] = {
 	teaches = L["Filigreed Flame Leggings"],
 	learnedAt = 100,
 }
-t[276947] = {
-	name = L["Pattern: Cloudy Stormsewn Cuffs"],
-	profession = L["Tailoring"],
-	teaches = L["Cloudy Stormsewn Cuffs"],
-	learnedAt = 50,
-}
 t[253986] = {
 	name = L["Pattern: Filigreed Shining Circlet"],
 	profession = L["Tailoring"],
@@ -32823,12 +37427,6 @@ t[4348] = {
 	teaches = L["Phoenix Gloves"],
 	learnedAt = 100,
 }
-t[276971] = {
-	name = L["Pattern: Azure Stormsewn Cuffs"],
-	profession = L["Tailoring"],
-	teaches = L["Azure Stormsewn Cuffs"],
-	learnedAt = 50,
-}
 t[14512] = {
 	name = L["Pattern: Truefaith Vestments"],
 	profession = L["Tailoring"],
@@ -32840,12 +37438,6 @@ t[4353] = {
 	profession = L["Tailoring"],
 	teaches = L["Spider Belt"],
 	learnedAt = 145,
-}
-t[276946] = {
-	name = L["Pattern: Cloudy Stormsewn Vest"],
-	profession = L["Tailoring"],
-	teaches = L["Cloudy Stormsewn Vest"],
-	learnedAt = 60,
 }
 t[22309] = {
 	name = L["Pattern: Big Bag of Enchantment"],
@@ -32882,12 +37474,6 @@ t[253948] = {
 	profession = L["Tailoring"],
 	teaches = L["Filigreed Shining Leggings"],
 	learnedAt = 100,
-}
-t[276973] = {
-	name = L["Pattern: Azure Stormsewn Cord"],
-	profession = L["Tailoring"],
-	teaches = L["Azure Stormsewn Cord"],
-	learnedAt = 50,
 }
 t[276991] = {
 	name = L["Pattern: Azure Stormsewn Epaulets"],
@@ -32930,18 +37516,6 @@ t[10320] = {
 	profession = L["Tailoring"],
 	teaches = L["Red Mageweave Headband"],
 	learnedAt = 200,
-}
-t[276974] = {
-	name = L["Pattern: Azure Stormsewn Leggings"],
-	profession = L["Tailoring"],
-	teaches = L["Azure Stormsewn Leggings"],
-	learnedAt = 60,
-}
-t[276949] = {
-	name = L["Pattern: Cloudy Stormsewn Cord"],
-	profession = L["Tailoring"],
-	teaches = L["Cloudy Stormsewn Cord"],
-	learnedAt = 50,
 }
 t[254000] = {
 	name = L["Pattern: Earthen Leggings"],
@@ -33039,18 +37613,6 @@ t[18414] = {
 	teaches = L["Belt of the Archmage"],
 	learnedAt = 295,
 }
-t[276975] = {
-	name = L["Pattern: Azure Stormsewn Shoes"],
-	profession = L["Tailoring"],
-	teaches = L["Azure Stormsewn Shoes"],
-	learnedAt = 55,
-}
-t[276972] = {
-	name = L["Pattern: Azure Stormsewn Handwraps"],
-	profession = L["Tailoring"],
-	teaches = L["Azure Stormsewn Handwraps"],
-	learnedAt = 55,
-}
 t[254046] = {
 	name = L["Pattern: Golden Cord"],
 	profession = L["Tailoring"],
@@ -33069,12 +37631,6 @@ t[18487] = {
 	teaches = L["Mooncloth Robe"],
 	learnedAt = 275,
 }
-t[276950] = {
-	name = L["Pattern: Cloudy Stormsewn Leggings"],
-	profession = L["Tailoring"],
-	teaches = L["Cloudy Stormsewn Leggings"],
-	learnedAt = 60,
-}
 t[7084] = {
 	name = L["Pattern: Crimson Silk Shoulders"],
 	profession = L["Tailoring"],
@@ -33086,18 +37642,6 @@ t[10312] = {
 	profession = L["Tailoring"],
 	teaches = L["Red Mageweave Gloves"],
 	learnedAt = 190,
-}
-t[276948] = {
-	name = L["Pattern: Cloudy Stormsewn Handwraps"],
-	profession = L["Tailoring"],
-	teaches = L["Cloudy Stormsewn Handwraps"],
-	learnedAt = 55,
-}
-t[276951] = {
-	name = L["Pattern: Cloudy Stormsewn Shoes"],
-	profession = L["Tailoring"],
-	teaches = L["Cloudy Stormsewn Shoes"],
-	learnedAt = 55,
 }
 t[254098] = {
 	name = L["Pattern: Frothing Gloves"],
